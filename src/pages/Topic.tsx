@@ -313,7 +313,7 @@ function Cases({ tp }: { tp: TopicStudyT }) {
   if (!c) return <Empty>{t('Worked examples are being written.')}</Empty>;
   return (
     <div>
-      <div className="flex flex-wrap gap-1.5 mb-4">{tp.cases.map((x, j) => <button key={j} className={`chip !text-[.8rem] !py-1 ${j === i ? '!bg-accent !text-accentInk !border-accent' : ''}`} onClick={() => { setI(j); setShown(1); }}>{x.title}</button>)}</div>
+      <div className="flex flex-wrap gap-1.5 mb-4">{tp.cases.map((x, j) => <button key={j} className={`chip !text-[.8rem] !py-1 max-w-full !whitespace-normal text-left ${j === i ? '!bg-accent !text-accentInk !border-accent' : ''}`} onClick={() => { setI(j); setShown(1); }}>{x.title}</button>)}</div>
       <motion.div key={i} initial={{ opacity: 0.4 }} animate={{ opacity: 1 }} className="max-w-3xl">
         <div className="card p-5" style={{ background: color('accent', 0.05) }}><div className="flex flex-wrap items-center gap-2"><span className="display text-2xl">{c.title}</span><Refs refs={[c.ref]} /></div><p className="font-serif text-[1.1rem] mt-1"><Rich text={c.question} /></p></div>
         <ol className="mt-3 space-y-2">{c.steps.slice(0, shown).map((s, j) => (
