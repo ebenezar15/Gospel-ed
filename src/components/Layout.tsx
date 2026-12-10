@@ -17,7 +17,7 @@ export const NAV: { group: string; items: { to: string; label: string; glyph: st
     { to: '/topics/ministries', label: t('Ministries in the Bible'), glyph: '⛪' }, { to: '/topics/gifts', label: t('Gifts & Talents'), glyph: '✿' },
   ] },
   { group: t('Reading the Bible'), items: [
-    { to: '/bible-history', label: t('Bible History'), glyph: '▤' }, { to: '/canon', label: t('Omitted & Lost Books'), glyph: '✠' },
+    { to: '/bible-history', label: t('Bible History'), glyph: '▤' }, { to: '/canon', label: t('Omitted & Lost Books'), glyph: '✠' }, { to: '/topics/canon-formation', label: t('Who Decided What Is In It'), glyph: '⚖' },
     { to: '/types', label: t('Types & Shadows'), glyph: '⇄' }, { to: '/symbols', label: t('Symbols & Imagery'), glyph: '◈' }, { to: '/paradoxes', label: t('Paradoxes'), glyph: '☯' },
     { to: '/gods', label: t('Gods of the Nations'), glyph: '♆' },
     { to: '/topics/hermeneutics', label: t('Interpreting the Bible'), glyph: '⌕' },
