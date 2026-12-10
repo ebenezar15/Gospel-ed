@@ -1,0 +1,2581 @@
+{
+ "id": "canon-formation",
+ "title": "Who Wrote the Bible, and Who Decided What Is In It?",
+ "subtitle": "How the books of the Bible were written, edited, collected, argued over and received, why Jewish, Protestant, Catholic, Orthodox and Ethiopian Bibles differ, and what Christians mean when they call the whole collection inspired",
+ "plain": "The Bible was not written in one go, and no single meeting chose its books. Many writers, scribes and editors produced it over more than a thousand years, and communities of believers recognised the books gradually because they kept reading them in worship. The core was settled early and is shared by every tradition: the Law, the Prophets, the Psalms, the four gospels, Acts and Paul's letters. The disagreements are about a few books at the edges, such as Tobit, Sirach and Maccabees in the Old Testament, which is why Protestant Bibles have 66 books, Catholic Bibles 73, and Orthodox and Ethiopian Bibles more. Christians agree that God inspired Scripture, but they explain it in different ways: most do not think God dictated it word by word, but that he prepared and guided real human authors who wrote in their own voices.",
+ "keyPoints": [
+  "No single person or council chose the books of the Bible for everyone. Churches and synagogues recognised them slowly, mainly by reading them in worship over generations.",
+  "The core is shared by every tradition and was accepted long before any official list: the Law, the Prophets, the Psalms, the four gospels, Acts and Paul's letters.",
+  "The differences are at the edges. Jews and Protestants follow the shorter Hebrew list for the Old Testament; Catholics, Orthodox and Ethiopians also accept books that came to Christians through the Greek Septuagint.",
+  "Popular stories about a 'Council of Jamnia' closing the Hebrew Bible, or the Council of Nicaea choosing the books, are not supported by the evidence.",
+  "Jerome and Augustine, about 400 AD, already disagreed about the extra Old Testament books. The Reformation argument repeated their debate more than a thousand years later.",
+  "The Bible shows its human side openly: scribes such as Baruch and Tertius, editors such as 'the men of Hezekiah', collections joined together, and wisdom adapted from Egypt.",
+  "Most Christian traditions teach that inspiration works through human authors rather than around them: God prepared the writers and carried them along, and the finished writing is 'God-breathed' (2 Tim 3:16).",
+  "Each tradition gives serious reasons for its list. Knowing those reasons helps believers read their own Bible with confidence and read other Christians' Bibles with respect."
+ ],
+ "groups": [
+  {
+   "id": "scripture",
+   "label": "Books and collections",
+   "color": "ot"
+  },
+  {
+   "id": "people",
+   "label": "People",
+   "color": "accent"
+  },
+  {
+   "id": "council",
+   "label": "Councils, lists and church traditions",
+   "color": "warn"
+  },
+  {
+   "id": "translation",
+   "label": "Translations",
+   "color": "accent-2"
+  },
+  {
+   "id": "evidence",
+   "label": "Manuscripts and evidence",
+   "color": "nt"
+  },
+  {
+   "id": "idea",
+   "label": "Ideas: inspiration and authority",
+   "color": "good"
+  }
+ ],
+ "map": {
+  "title": "How books, people, councils and translations connect",
+  "intro": "Start with the Hebrew Bible in the centre-left and the apostles' writings in the centre-right. Follow the arrows to see how translations carried the books, how people argued over the edges, how lists and councils recorded what churches already read, and how ideas about inspiration explain what was happening. Colours show the kind of node. No node is 'the moment the Bible was decided'; the map shows a long process.",
+  "nodes": [
+   {
+    "id": "tanakh",
+    "label": "Hebrew Bible (Tanakh)",
+    "group": "scripture",
+    "detail": "The Jewish Scriptures in three parts: Torah (Law), Nevi'im (Prophets) and Ketuvim (Writings). The first letters T-N-K give the name Tanakh. Jews count 24 books; Protestants count the same content as 39 books.",
+    "refs": [
+     "Luke 24:44",
+     "Neh 8:8"
+    ],
+    "examples": [
+     "Torah: Genesis to Deuteronomy",
+     "Prophets: Joshua to Malachi, including Kings",
+     "Writings: Psalms, Proverbs, Job, Daniel, Chronicles"
+    ]
+   },
+   {
+    "id": "jesus-bible",
+    "label": "The Scriptures Jesus read",
+    "group": "scripture",
+    "detail": "Jesus speaks of 'the law of Moses, and the prophets, and the psalms' (Luke 24:44) and of the martyrs 'from Abel to Zacharias' (Matt 23:35). Many scholars read the second saying as running from Genesis to Chronicles, the last book in the Jewish order, though this is debated. Either way, Jesus treats a recognised body of Scripture as authoritative.",
+    "refs": [
+     "Luke 24:44",
+     "Matt 23:35",
+     "2 Chr 24:20-21",
+     "Matt 5:17-18"
+    ]
+   },
+   {
+    "id": "ben-sira",
+    "label": "Ben Sira's grandson",
+    "group": "evidence",
+    "detail": "About 132 BC the grandson of the Jerusalem teacher Jesus ben Sira moved to Egypt and translated his grandfather's book into Greek. His preface speaks three times of 'the law, the prophets and the other books'. This is the earliest clear witness to a three-part collection.",
+    "refs": [
+     "Luke 24:44"
+    ]
+   },
+   {
+    "id": "josephus",
+    "label": "Josephus: 22 books",
+    "group": "people",
+    "detail": "Around 95 AD the Jewish historian Josephus wrote (*Against Apion* 1.37-43) that the Jews have only 22 books worthy of trust: five of Moses, thirteen of the prophets and four of hymns and wisdom. Books written after the time of Artaxerxes did not have the same authority, because the exact succession of prophets had stopped.",
+    "refs": [
+     "Mal 4:4-6"
+    ]
+   },
+   {
+    "id": "yavneh",
+    "label": "Yavneh: no council",
+    "group": "council",
+    "detail": "After the temple fell in 70 AD, rabbis gathered at Yavneh (Jamnia). In 1871 Heinrich Graetz suggested they held a council that closed the Hebrew canon about 90 AD. Jack P. Lewis (1964) showed there is no evidence of such a council. There was a school, and its rabbis debated whether a few books, especially Song of Songs and Ecclesiastes, 'make the hands unclean', their way of saying a scroll was holy.",
+    "refs": [
+     "Song 1:1",
+     "Eccl 12:12-13"
+    ]
+   },
+   {
+    "id": "septuagint",
+    "label": "Septuagint (Greek Old Testament)",
+    "group": "translation",
+    "detail": "Greek-speaking Jews in Alexandria translated the Law in the 200s BC and the other books over the next century or more. The name means 'seventy', from the legend in the *Letter of Aristeas* of 72 translators. The early church mostly read the Old Testament in this Greek form.",
+    "refs": [
+     "Acts 8:30-31",
+     "Heb 10:5-7"
+    ]
+   },
+   {
+    "id": "deuterocanon",
+    "label": "The extra books",
+    "group": "scripture",
+    "detail": "Tobit, Judith, Wisdom of Solomon, Sirach, Baruch, 1 and 2 Maccabees, and additions to Esther and Daniel. Catholics call them deuterocanonical ('second canon'); Orthodox call them anagignoskomena ('books to be read'); Protestants call them the Apocrypha. Orthodox and Ethiopian Bibles add further books.",
+    "refs": [
+     "Heb 11:35"
+    ]
+   },
+   {
+    "id": "dss",
+    "label": "Dead Sea Scrolls",
+    "group": "evidence",
+    "detail": "Found from 1947 near Qumran. They include copies or fragments of every book of the Hebrew Bible except Esther, and also Hebrew and Aramaic copies of Tobit, Sirach, 1 Enoch and Jubilees. They show that around Jesus's time the core books were treated as Scripture while the edges were still open in some groups.",
+    "refs": [
+     "Isa 40:8"
+    ]
+   },
+   {
+    "id": "apostolic",
+    "label": "Gospels and apostles' letters",
+    "group": "scripture",
+    "detail": "From the start the apostles' letters were read aloud in church and passed between congregations. 2 Peter already places Paul's letters alongside 'the other scriptures', and about 150 AD Justin Martyr says the 'memoirs of the apostles' were read on Sundays with the prophets.",
+    "refs": [
+     "Col 4:16",
+     "1 Thess 5:27",
+     "2 Pet 3:15-16",
+     "1 Tim 5:18"
+    ]
+   },
+   {
+    "id": "marcion",
+    "label": "Marcion's cut-down Bible",
+    "group": "people",
+    "detail": "A wealthy shipowner from Pontus who taught that the God of the Old Testament was a lesser god. About 144 AD the Roman church expelled him. He kept only an edited Luke and ten edited letters of Paul, perhaps the first fixed list of Christian Scripture.",
+    "refs": [
+     "Gal 1:8",
+     "Rom 15:4"
+    ]
+   },
+   {
+    "id": "irenaeus",
+    "label": "Irenaeus: four gospels",
+    "group": "people",
+    "detail": "Bishop of Lyon about 180 AD, a student of Polycarp who had known John. In *Against Heresies* 3.11.8 he argued that there are exactly four gospels, like the four winds, against groups who used fewer or more.",
+    "refs": [
+     "John 21:24-25"
+    ]
+   },
+   {
+    "id": "muratorian",
+    "label": "Muratorian Fragment",
+    "group": "evidence",
+    "detail": "A Latin list of New Testament books published by L. A. Muratori in 1740. Most scholars date the original to about 170-200 AD; Albert Sundberg (1973) and Geoffrey Hahneman (1992) argue for the 300s. It accepts most of our New Testament plus the Wisdom of Solomon and the Apocalypse of Peter, and excludes the Shepherd of Hermas from public reading.",
+    "refs": [
+     "Rev 1:3"
+    ]
+   },
+   {
+    "id": "eusebius",
+    "label": "Eusebius sorts the books",
+    "group": "people",
+    "detail": "Bishop of Caesarea and first great church historian. In his *Church History* 3.25 (finished about 325) he grouped books as accepted, disputed and spurious. James, Jude, 2 Peter and 2-3 John were disputed but used by many; Revelation he placed in two groups at once.",
+    "refs": [
+     "Jas 1:1",
+     "Jude 1:3"
+    ]
+   },
+   {
+    "id": "athanasius",
+    "label": "Athanasius, 367 AD",
+    "group": "people",
+    "detail": "In his 39th Festal (Easter) Letter of 367 the bishop of Alexandria listed exactly our 27 New Testament books, the first surviving list to do so. He called them 'fountains of salvation' and forbade adding or removing. His Old Testament omitted Esther and included Baruch.",
+    "refs": [
+     "Rev 22:18-19"
+    ]
+   },
+   {
+    "id": "nicaea",
+    "label": "Nicaea 325: no list",
+    "group": "council",
+    "detail": "The Council of Nicaea dealt with whether the Son is fully God, the date of Easter and church discipline. None of its canons or creed mention a list of books. The idea that Nicaea chose the Bible is a modern myth.",
+    "refs": [
+     "John 1:1"
+    ]
+   },
+   {
+    "id": "african-councils",
+    "label": "Hippo 393, Carthage 397/419",
+    "group": "council",
+    "detail": "Regional councils in North Africa, with Augustine taking part, listed the books to be read in church as Scripture: an Old Testament including Tobit, Judith, Wisdom, Sirach and 1-2 Maccabees, and the 27-book New Testament. They asked the church overseas to confirm. Their list became the norm in the Latin West.",
+    "refs": [
+     "Acts 15:28"
+    ]
+   },
+   {
+    "id": "jerome",
+    "label": "Jerome (c. 347-420)",
+    "group": "people",
+    "detail": "Scholar who learned Hebrew and translated the Old Testament into Latin from the Hebrew (about 390-405). He held that only the books of the Hebrew Bible were canonical; the others could be read 'for the edification of the people' but not to prove doctrine.",
+    "refs": [
+     "Jonah 4:6"
+    ]
+   },
+   {
+    "id": "augustine",
+    "label": "Augustine (354-430)",
+    "group": "people",
+    "detail": "Bishop of Hippo. He accepted the wider list the churches read, believed the same Spirit worked in the Septuagint translators (*City of God* 18.43), and worried that Jerome's new translation would divide Greek and Latin churches.",
+    "refs": [
+     "Jonah 4:6"
+    ]
+   },
+   {
+    "id": "oea",
+    "label": "The gourd riot at Oea",
+    "group": "evidence",
+    "detail": "About 403 Augustine told Jerome (Letter 71) that a congregation at Oea (Tripoli) protested when the bishop read Jerome's 'ivy' instead of the familiar 'gourd' in Jonah 4. The bishop changed it back to keep his flock. The Hebrew word is kikayon, probably the castor-oil plant.",
+    "refs": [
+     "Jonah 4:6-10"
+    ]
+   },
+   {
+    "id": "vulgate",
+    "label": "Vulgate (Latin Bible)",
+    "group": "translation",
+    "detail": "Jerome's translations, with older Latin texts for some books, became the standard Latin Bible of the West. It carried both Jerome's prefaces doubting the extra books and the books themselves.",
+    "refs": [
+     "Neh 8:8"
+    ]
+   },
+   {
+    "id": "peshitta",
+    "label": "Syriac Peshitta",
+    "group": "translation",
+    "detail": "The Bible of Syriac-speaking churches from about the 400s. Its New Testament has 22 books, without 2 Peter, 2-3 John, Jude and Revelation. The Assyrian Church of the East still reads this 22-book New Testament.",
+    "refs": [
+     "2 Pet 1:1"
+    ]
+   },
+   {
+    "id": "ethiopian",
+    "label": "Ethiopian 81-book Bible",
+    "group": "council",
+    "detail": "The Ethiopian Orthodox Tewahedo Church traditionally counts 81 books, including 1 Enoch, Jubilees and three books of Meqabyan. Which books make up the 81 varies between lists. Jude 1:14-15 quotes 1 Enoch, which is one reason Ethiopians value it.",
+    "refs": [
+     "Jude 1:14-15"
+    ]
+   },
+   {
+    "id": "orthodox",
+    "label": "Orthodox: open edges",
+    "group": "council",
+    "detail": "Eastern Orthodox churches read the Septuagint books, often including 3 Maccabees, 1 Esdras, the Prayer of Manasseh and Psalm 151. The Synod of Jerusalem (1672) called the extra books genuine Scripture. Revelation is accepted but not read in the Divine Liturgy.",
+    "refs": [
+     "Rev 1:3"
+    ]
+   },
+   {
+    "id": "luther",
+    "label": "Luther (1483-1546)",
+    "group": "people",
+    "detail": "At Leipzig in 1519 he denied that 2 Maccabees could prove purgatory. In his 1522 New Testament he placed Hebrews, James, Jude and Revelation at the end, unnumbered. His 1534 Bible gathered the extra Old Testament books between the testaments as 'Apocrypha'.",
+    "refs": [
+     "Rom 3:28",
+     "Jas 2:24"
+    ]
+   },
+   {
+    "id": "trent",
+    "label": "Council of Trent, 1546",
+    "group": "council",
+    "detail": "On 8 April 1546 Trent listed the books, the same as Florence (1442), and declared anathema anyone who does not accept them all, in the Vulgate, as sacred and canonical. This made the Catholic list binding as dogma.",
+    "refs": [
+     "2 Tim 3:16"
+    ]
+   },
+   {
+    "id": "protestant-confessions",
+    "label": "39 Articles and Westminster",
+    "group": "council",
+    "detail": "The Church of England's Article VI (1563) says the Apocrypha is read 'for example of life and instruction of manners' but not to establish doctrine, citing Jerome. The Westminster Confession (1646) says these books are no part of the canon and are to be used like other human writings.",
+    "refs": [
+     "Acts 17:11"
+    ]
+   },
+   {
+    "id": "criteria",
+    "label": "Tests the churches used",
+    "group": "idea",
+    "detail": "Early Christians asked: Is the book from the apostles or their circle? Is it early? Does it agree with the faith handed down? Is it read by churches everywhere? These tests were applied over centuries, not by a committee.",
+    "refs": [
+     "Gal 1:8",
+     "1 John 4:1-3",
+     "2 Thess 2:15"
+    ]
+   },
+   {
+    "id": "inspiration",
+    "label": "God-breathed Scripture",
+    "group": "idea",
+    "detail": "Paul calls all Scripture 'God-breathed' (2 Tim 3:16), and Peter says the prophets spoke as they were 'carried along' by the Holy Spirit (2 Pet 1:21). Both describe the result and the process without saying how the human and divine sides fit together.",
+    "refs": [
+     "2 Tim 3:15-16",
+     "2 Pet 1:20-21",
+     "Heb 1:1-2"
+    ]
+   },
+   {
+    "id": "editors",
+    "label": "Scribes and editors",
+    "group": "idea",
+    "detail": "Baruch wrote Jeremiah's words (Jer 36), Tertius wrote Romans (Rom 16:22), 'the men of Hezekiah' copied Solomon's proverbs (Prov 25:1), and an editor closed a collection of David's prayers (Ps 72:20). Luke researched before he wrote (Luke 1:1-4).",
+    "refs": [
+     "Jer 36:4",
+     "Rom 16:22",
+     "Prov 25:1",
+     "Ps 72:20",
+     "Luke 1:1-4"
+    ]
+   },
+   {
+    "id": "amenemope",
+    "label": "Egypt's Amenemope",
+    "group": "evidence",
+    "detail": "An Egyptian teaching of 30 chapters, published in the early 1920s. Adolf Erman (1924) noticed close parallels with Proverbs 22:17-23:11 and the 'thirty sayings' of Prov 22:20. Most scholars think Proverbs adapted it for Israel; a minority doubt direct borrowing.",
+    "refs": [
+     "Prov 22:17-21",
+     "Prov 23:4-5"
+    ]
+   },
+   {
+    "id": "providence",
+    "label": "Providence: prepared writers",
+    "group": "idea",
+    "detail": "God tells Jeremiah he knew and appointed him before birth (Jer 1:5); Paul says God set him apart from his mother's womb (Gal 1:15). On this view God shaped each writer's life, language and experience so that they wrote freely in their own voices what God intended.",
+    "refs": [
+     "Jer 1:5",
+     "Gal 1:15",
+     "Acts 7:22"
+    ]
+   },
+   {
+    "id": "tamil",
+    "label": "Tamil Bible, from 1714",
+    "group": "translation",
+    "detail": "The German missionary Bartholomäus Ziegenbalg printed a Tamil New Testament at Tranquebar in 1714, among the first printed Scriptures in any Indian language. Benjamin Schultze finished the Old Testament (1720s); Johann Philipp Fabricius produced a careful revision later in the century. Tamil Protestant Bibles follow the 66-book list; Tamil Catholic Bibles have 73.",
+    "refs": [
+     "Acts 2:8-11"
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "ben-sira",
+    "to": "tanakh",
+    "label": "witnesses three parts by 132 BC"
+   },
+   {
+    "from": "jesus-bible",
+    "to": "tanakh",
+    "label": "Law, Prophets and Psalms"
+   },
+   {
+    "from": "josephus",
+    "to": "tanakh",
+    "label": "counts 22 books"
+   },
+   {
+    "from": "yavneh",
+    "to": "tanakh",
+    "label": "debated edges, did not close it"
+   },
+   {
+    "from": "tanakh",
+    "to": "septuagint",
+    "label": "translated into Greek"
+   },
+   {
+    "from": "septuagint",
+    "to": "deuterocanon",
+    "label": "travelled together with"
+   },
+   {
+    "from": "dss",
+    "to": "tanakh",
+    "label": "copies of every book except Esther"
+   },
+   {
+    "from": "dss",
+    "to": "deuterocanon",
+    "label": "Hebrew Tobit and Sirach found"
+   },
+   {
+    "from": "dss",
+    "to": "ethiopian",
+    "label": "Enoch and Jubilees widely copied"
+   },
+   {
+    "from": "septuagint",
+    "to": "apostolic",
+    "label": "often quoted by apostles"
+   },
+   {
+    "from": "marcion",
+    "to": "tanakh",
+    "label": "rejected entirely"
+   },
+   {
+    "from": "marcion",
+    "to": "apostolic",
+    "label": "kept edited Luke and Paul"
+   },
+   {
+    "from": "irenaeus",
+    "to": "marcion",
+    "label": "answered"
+   },
+   {
+    "from": "irenaeus",
+    "to": "apostolic",
+    "label": "defends four gospels"
+   },
+   {
+    "from": "muratorian",
+    "to": "apostolic",
+    "label": "lists most of the NT"
+   },
+   {
+    "from": "muratorian",
+    "to": "deuterocanon",
+    "label": "includes Wisdom of Solomon"
+   },
+   {
+    "from": "criteria",
+    "to": "apostolic",
+    "label": "used to recognise"
+   },
+   {
+    "from": "eusebius",
+    "to": "criteria",
+    "label": "applies: accepted, disputed, spurious"
+   },
+   {
+    "from": "athanasius",
+    "to": "apostolic",
+    "label": "first exact list of 27"
+   },
+   {
+    "from": "athanasius",
+    "to": "deuterocanon",
+    "label": "'to be read', not canon"
+   },
+   {
+    "from": "nicaea",
+    "to": "athanasius",
+    "label": "Athanasius defended its creed, not a list"
+   },
+   {
+    "from": "augustine",
+    "to": "african-councils",
+    "label": "took part in"
+   },
+   {
+    "from": "african-councils",
+    "to": "deuterocanon",
+    "label": "included as Scripture"
+   },
+   {
+    "from": "african-councils",
+    "to": "apostolic",
+    "label": "27 books"
+   },
+   {
+    "from": "jerome",
+    "to": "tanakh",
+    "label": "translated from Hebrew"
+   },
+   {
+    "from": "jerome",
+    "to": "deuterocanon",
+    "label": "read for edification only"
+   },
+   {
+    "from": "augustine",
+    "to": "jerome",
+    "label": "letters of disagreement"
+   },
+   {
+    "from": "augustine",
+    "to": "septuagint",
+    "label": "translators inspired too"
+   },
+   {
+    "from": "oea",
+    "to": "jerome",
+    "label": "protest at his 'ivy'"
+   },
+   {
+    "from": "oea",
+    "to": "augustine",
+    "label": "reported in Letter 71"
+   },
+   {
+    "from": "jerome",
+    "to": "vulgate",
+    "label": "main translator"
+   },
+   {
+    "from": "peshitta",
+    "to": "apostolic",
+    "label": "22-book NT"
+   },
+   {
+    "from": "ethiopian",
+    "to": "deuterocanon",
+    "label": "keeps and adds more"
+   },
+   {
+    "from": "orthodox",
+    "to": "septuagint",
+    "label": "reads OT in this form"
+   },
+   {
+    "from": "luther",
+    "to": "jerome",
+    "label": "appeals to"
+   },
+   {
+    "from": "luther",
+    "to": "deuterocanon",
+    "label": "'Apocrypha' between testaments"
+   },
+   {
+    "from": "trent",
+    "to": "luther",
+    "label": "responds to"
+   },
+   {
+    "from": "trent",
+    "to": "african-councils",
+    "label": "confirms the same list"
+   },
+   {
+    "from": "protestant-confessions",
+    "to": "jerome",
+    "label": "cite his view"
+   },
+   {
+    "from": "orthodox",
+    "to": "protestant-confessions",
+    "label": "Jerusalem 1672 rejects"
+   },
+   {
+    "from": "inspiration",
+    "to": "tanakh",
+    "label": "Paul's 'all scripture'"
+   },
+   {
+    "from": "inspiration",
+    "to": "editors",
+    "label": "includes their finished work"
+   },
+   {
+    "from": "providence",
+    "to": "inspiration",
+    "label": "explains how, on many views"
+   },
+   {
+    "from": "providence",
+    "to": "editors",
+    "label": "prepared their lives"
+   },
+   {
+    "from": "amenemope",
+    "to": "editors",
+    "label": "adapted by Israel's sages"
+   },
+   {
+    "from": "vulgate",
+    "to": "trent",
+    "label": "declared authentic"
+   },
+   {
+    "from": "tamil",
+    "to": "protestant-confessions",
+    "label": "follows 66-book list"
+   },
+   {
+    "from": "tamil",
+    "to": "septuagint",
+    "label": "both bring Scripture into a new language"
+   },
+   {
+    "from": "criteria",
+    "to": "african-councils",
+    "label": "later written into lists"
+   }
+  ]
+ },
+ "flow": {
+  "title": "How a book became Scripture",
+  "intro": "This is the usual path a biblical book followed, as historians reconstruct it. Not every book passed every step in the same order, and the time between the first and last steps could be centuries. Use the questions at each step on any book you are studying, for example Jeremiah, Proverbs, Esther, Hebrews or Revelation.",
+  "steps": [
+   {
+    "label": "1. God speaks and acts",
+    "detail": "Scripture begins with events and words: the exodus, the prophets' oracles, the life, death and resurrection of Jesus. Many words were spoken long before anyone wrote them down. Believers see God already at work here.",
+    "ask": [
+     "What happened or was spoken before this book was written?",
+     "Who were the first hearers or eyewitnesses?"
+    ],
+    "refs": [
+     "Heb 1:1-2",
+     "Jer 1:5",
+     "1 John 1:1-3"
+    ]
+   },
+   {
+    "label": "2. Writing down",
+    "detail": "A prophet, apostle or scribe puts the words in writing. Often a secretary wrote: Baruch for Jeremiah, Tertius for Paul's letter to Rome. Some writers, like Luke, gathered sources and checked them first.",
+    "ask": [
+     "Who is named as writer, and who actually held the pen?",
+     "Does the book say how it was written?",
+     "What sources does the author mention?"
+    ],
+    "refs": [
+     "Jer 36:4",
+     "Rom 16:22",
+     "Luke 1:1-4",
+     "Exod 24:4"
+    ]
+   },
+   {
+    "label": "3. Editing and collecting",
+    "detail": "Later editors joined smaller collections, added headings, dates and notes, and sometimes produced new editions. The Psalms are five collections; Proverbs contains several, one copied by 'the men of Hezekiah'. Jeremiah's scroll was rewritten with 'many like words' added.",
+    "ask": [
+     "Are there signs of an editor (headings, third-person notes, closing notes)?",
+     "Is the book made of smaller collections?",
+     "Does the book admit any borrowing or adaptation?"
+    ],
+    "refs": [
+     "Ps 72:20",
+     "Prov 25:1",
+     "Jer 36:32",
+     "Ezek 1:1-4"
+    ]
+   },
+   {
+    "label": "4. Copying and sharing",
+    "detail": "Scrolls and later codices (books with pages) were copied by hand and carried to other towns. Paul tells churches to swap letters. Copying introduced small variations; textual criticism compares manuscripts to recover the earliest wording.",
+    "ask": [
+     "How widely did the book spread, and how early?",
+     "Are there early manuscripts or quotations?",
+     "Do the copies differ in any important places?"
+    ],
+    "refs": [
+     "Col 4:16",
+     "Deut 31:24-26",
+     "2 Pet 3:15-16"
+    ]
+   },
+   {
+    "label": "5. Reading aloud in worship",
+    "detail": "The decisive step for most books. Synagogues read the Law and Prophets; churches read the gospels and apostles' letters next to them. A book that was read in worship for generations became Scripture in practice long before anyone listed it.",
+    "ask": [
+     "Was this book read publicly in worship? Where and from when?",
+     "Did teachers quote it as Scripture?"
+    ],
+    "refs": [
+     "Neh 8:8",
+     "Luke 4:16-21",
+     "1 Thess 5:27",
+     "1 Tim 4:13"
+    ]
+   },
+   {
+    "label": "6. Testing at the edges",
+    "detail": "Where a book was doubted, teachers asked: Is it from a prophet or apostle, or their circle? Is it early? Does it agree with the faith already received? Do churches everywhere use it? Jewish teachers debated Esther, Ezekiel, Song of Songs and Ecclesiastes; Christians debated Hebrews, James, 2 Peter, Jude and Revelation.",
+    "ask": [
+     "Who doubted this book, and why?",
+     "What answered their doubts?",
+     "Did the doubt last in some regions?"
+    ],
+    "refs": [
+     "Gal 1:8",
+     "1 John 4:1-3",
+     "2 Thess 2:2"
+    ]
+   },
+   {
+    "label": "7. Listing",
+    "detail": "Bishops, historians and councils wrote down what their churches read: Melito (about 170), the Muratorian Fragment, Eusebius (about 325), Athanasius (367), Hippo (393) and Carthage (397, 419). Later, Florence (1442), Trent (1546), the Protestant confessions and the Synod of Jerusalem (1672) fixed the lists of particular churches.",
+    "ask": [
+     "Is this list describing existing use or changing it?",
+     "Was it local or for the whole church?",
+     "Who accepted it later?"
+    ],
+    "refs": [
+     "Acts 15:28",
+     "Rev 22:18-19"
+    ]
+   },
+   {
+    "label": "8. Translation and reception",
+    "detail": "Each new language community receives the collection again: Greek, Latin, Syriac, Ge'ez, German, English, Tamil. Translators must decide which books to include and how to render hard words, as the gourd at Oea showed.",
+    "ask": [
+     "Which list does my translation follow, and why?",
+     "What notes or headings does it add?",
+     "Where does a translation choice change how a passage reads?"
+    ],
+    "refs": [
+     "Acts 2:8-11",
+     "Jonah 4:6"
+    ]
+   }
+  ]
+ },
+ "decision": {
+  "title": "Why does my Bible have 66, 73 or 81 books?",
+  "intro": "Open the contents page of a Bible and answer the questions. The tree tells you which tradition's list it follows and why. Every result is a list held by sincere believers for serious reasons; none is a 'wrong' Bible.",
+  "start": "q-start",
+  "nodes": [
+   {
+    "id": "q-start",
+    "q": "What does your Bible contain?",
+    "options": [
+     {
+      "label": "Only the Hebrew Bible, in three parts: Torah, Prophets, Writings",
+      "next": "r-jewish"
+     },
+     {
+      "label": "An Old Testament and a New Testament",
+      "next": "q-nt"
+     }
+    ]
+   },
+   {
+    "id": "q-nt",
+    "q": "Count the New Testament books. Are 2 Peter, 2 John, 3 John, Jude and Revelation there?",
+    "options": [
+     {
+      "label": "Yes, all 27 books are there",
+      "next": "q-deutero"
+     },
+     {
+      "label": "No, there are 22 books and those five are missing",
+      "next": "r-peshitta"
+     }
+    ]
+   },
+   {
+    "id": "q-deutero",
+    "q": "Does the Old Testament include Tobit, Judith, Wisdom, Sirach, Baruch and 1-2 Maccabees?",
+    "options": [
+     {
+      "label": "No, none of them",
+      "next": "r-protestant"
+     },
+     {
+      "label": "Yes, but in a separate section between the testaments called 'Apocrypha'",
+      "next": "r-protestant-apoc"
+     },
+     {
+      "label": "Yes, mixed in among the other Old Testament books",
+      "next": "q-more"
+     }
+    ]
+   },
+   {
+    "id": "q-more",
+    "q": "Does it also include 1 Esdras, 3 Maccabees, the Prayer of Manasseh or Psalm 151 in the main text?",
+    "options": [
+     {
+      "label": "No",
+      "next": "r-catholic"
+     },
+     {
+      "label": "Yes",
+      "next": "q-enoch"
+     }
+    ]
+   },
+   {
+    "id": "q-enoch",
+    "q": "Does it include 1 Enoch and Jubilees?",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "r-ethiopian"
+     },
+     {
+      "label": "No",
+      "next": "q-esdras"
+     }
+    ]
+   },
+   {
+    "id": "q-esdras",
+    "q": "Does it include 2 Esdras (also called 3 Ezra or 4 Ezra), as Slavonic and Russian Bibles do?",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "r-slavonic"
+     },
+     {
+      "label": "No, but 4 Maccabees may appear in an appendix",
+      "next": "r-greek"
+     }
+    ]
+   }
+  ],
+  "results": [
+   {
+    "id": "r-jewish",
+    "title": "The Jewish Tanakh: 24 books",
+    "text": "This is the Hebrew Bible as Jews read it, with the same content as the Protestant Old Testament but counted as 24 books (the twelve minor prophets are one book, Samuel, Kings, Chronicles and Ezra-Nehemiah are one each). It ends with Chronicles. The list was settled by long use in synagogues; rabbis debated only a few books at the edges.",
+    "refs": [
+     "Luke 24:44",
+     "Neh 8:8"
+    ]
+   },
+   {
+    "id": "r-peshitta",
+    "title": "The Syriac Peshitta tradition",
+    "text": "Your New Testament follows the ancient Syriac Bible used by the Assyrian Church of the East. Those five books were doubted in parts of the East and never entered its Bible. Other Syriac churches later added them from later translations.",
+    "refs": [
+     "2 Pet 1:1",
+     "Jude 1:1"
+    ]
+   },
+   {
+    "id": "r-protestant",
+    "title": "The Protestant Bible: 66 books",
+    "text": "39 Old Testament books (the Hebrew Bible, counted differently) and 27 New Testament books. Protestants follow Jerome and the Jewish canon for the Old Testament, arguing that this is the Bible Jesus and the apostles received from Israel. Most Protestant Bibles since the 1800s leave the Apocrypha out completely.",
+    "refs": [
+     "Luke 24:44",
+     "Rom 3:1-2"
+    ]
+   },
+   {
+    "id": "r-protestant-apoc",
+    "title": "A Protestant Bible with the Apocrypha",
+    "text": "This is the older Protestant practice: Luther's 1534 Bible and the 1611 King James Version printed the extra books between the testaments. Anglicans and Lutherans read them for example and instruction but not to establish doctrine (Article VI). Some modern ecumenical editions do the same.",
+    "refs": [
+     "Acts 17:11"
+    ]
+   },
+   {
+    "id": "r-catholic",
+    "title": "The Catholic Bible: 73 books",
+    "text": "46 Old Testament books and 27 New Testament books. The seven extra books (Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees) and the longer Esther and Daniel follow the list of Hippo and Carthage, repeated at Florence (1442) and defined at Trent (1546). Catholics call them deuterocanonical.",
+    "refs": [
+     "Heb 11:35",
+     "2 Tim 3:16"
+    ]
+   },
+   {
+    "id": "r-greek",
+    "title": "A Greek Orthodox Bible (mid-70s)",
+    "text": "The Old Testament follows the Septuagint, including 1 Esdras, 3 Maccabees, the Prayer of Manasseh and Psalm 151; 4 Maccabees is often in an appendix. The total depends on how books are counted. The Orthodox call the extra books anagignoskomena, 'books to be read', and value them in worship.",
+    "refs": [
+     "Rev 1:3"
+    ]
+   },
+   {
+    "id": "r-slavonic",
+    "title": "A Slavonic or Russian Orthodox Bible",
+    "text": "Slavonic and Russian Bibles also include 2 and 3 Esdras (in their numbering), books inherited through the Latin tradition. Orthodox churches never held a council like Trent to fix the edges, so national Bibles differ slightly.",
+    "refs": [
+     "Rev 1:3"
+    ]
+   },
+   {
+    "id": "r-ethiopian",
+    "title": "The Ethiopian Bible: about 81 books",
+    "text": "The Ethiopian Orthodox Tewahedo Church counts 81 books, including 1 Enoch, Jubilees and the books of Meqabyan. The number 81 is traditional, but the exact list varies between sources. 1 Enoch is quoted in Jude 1:14-15, and both Enoch and Jubilees were widely copied among Jews before Jesus.",
+    "refs": [
+     "Jude 1:14-15",
+     "Gen 5:24"
+    ]
+   }
+  ]
+ },
+ "timeline": {
+  "title": "From scrolls to settled lists: key moments",
+  "events": [
+   {
+    "year": -250,
+    "label": "The Law translated into Greek",
+    "text": "Jews in Alexandria translate the five books of Moses into Greek, probably in the mid-200s BC. The *Letter of Aristeas* later tells the legend of 72 translators. The Prophets and Writings follow over roughly the next century and more.",
+    "group": "translation"
+   },
+   {
+    "year": -132,
+    "label": "Ben Sira's grandson in Egypt",
+    "text": "He translates his grandfather's wisdom book into Greek and mentions 'the law, the prophets and the other books'. This is the earliest clear witness to the three-part Hebrew Bible. He also warns that translation never carries exactly the same sense.",
+    "group": "evidence"
+   },
+   {
+    "year": -100,
+    "label": "Great Isaiah Scroll copied",
+    "text": "The complete Isaiah scroll later found at Qumran is usually dated to the 100s BC. It is about a thousand years older than the medieval Hebrew manuscripts used before 1947, and it largely agrees with them.",
+    "group": "evidence"
+   },
+   {
+    "year": 30,
+    "label": "Jesus opens the Scriptures",
+    "text": "After the resurrection Jesus speaks of what is written about him in 'the law of Moses, and the prophets, and the psalms' (Luke 24:44). The date is approximate (about 30 or 33 AD).",
+    "group": "scripture"
+   },
+   {
+    "year": 57,
+    "label": "Paul writes to Rome through Tertius",
+    "text": "About 57 AD Paul's secretary Tertius adds his own greeting at the end of Romans. By this time Paul's letters are being read aloud and passed between churches.",
+    "group": "scripture"
+   },
+   {
+    "year": 95,
+    "label": "Josephus counts 22 books",
+    "text": "In *Against Apion* the Jewish historian says the Jews have 22 trusted books and that later books lack the same authority because prophecy had ceased. Around the same time *4 Ezra* speaks of 24 public books.",
+    "group": "people"
+   },
+   {
+    "year": 144,
+    "label": "Marcion expelled at Rome",
+    "text": "The traditional date. Marcion keeps only an edited Luke and ten letters of Paul and rejects the Old Testament. Other churches respond by affirming both Testaments.",
+    "group": "people"
+   },
+   {
+    "year": 170,
+    "label": "Melito's journey east",
+    "text": "Melito, bishop of Sardis, travels to the Holy Land to learn the Old Testament books. His list, preserved by Eusebius, does not include Esther.",
+    "group": "council"
+   },
+   {
+    "year": 180,
+    "label": "Irenaeus defends four gospels",
+    "text": "In *Against Heresies* the bishop of Lyon argues that the church has exactly four gospels, no more and no fewer. The four are already widely read.",
+    "group": "people"
+   },
+   {
+    "year": 190,
+    "label": "Muratorian list (date debated)",
+    "text": "Most scholars date this Latin list of New Testament books to about 170-200; some argue for the 300s. It accepts most of our New Testament and the Wisdom of Solomon.",
+    "group": "evidence"
+   },
+   {
+    "year": 200,
+    "label": "Mishnah records the debates",
+    "text": "The Mishnah, the first written collection of rabbinic law, records arguments about whether Song of Songs and Ecclesiastes 'make the hands unclean'. Rabbi Akiva calls the Song the Holy of Holies.",
+    "group": "council"
+   },
+   {
+    "year": 325,
+    "label": "Nicaea; Eusebius's piles",
+    "text": "The Council of Nicaea meets about the deity of Christ and the date of Easter; it makes no list of books. Around this time Eusebius sorts books into accepted, disputed and spurious.",
+    "group": "council"
+   },
+   {
+    "year": 367,
+    "label": "Athanasius lists the 27",
+    "text": "The bishop of Alexandria's 39th Festal Letter lists exactly the 27 books of our New Testament, the first known list to do so. His Old Testament leaves out Esther.",
+    "group": "council"
+   },
+   {
+    "year": 393,
+    "label": "Council of Hippo",
+    "text": "A North African council, with Augustine present, lists the books to be read in church as Scripture, including Tobit, Judith, Wisdom, Sirach and 1-2 Maccabees. The list is repeated at Carthage in 397 and again in 419.",
+    "group": "council"
+   },
+   {
+    "year": 403,
+    "label": "The gourd riot at Oea",
+    "text": "Augustine writes to Jerome (Letter 71) about the uproar when the bishop of Oea read 'ivy' in Jonah 4. Jerome replies (his Letter 112, about 404) defending his rendering of the Hebrew kikayon.",
+    "group": "translation"
+   },
+   {
+    "year": 405,
+    "label": "Jerome finishes his Hebrew-based Old Testament",
+    "text": "Jerome completes his Latin translation of the Old Testament from the Hebrew, begun about 390. In his prefaces he separates books found only in Greek.",
+    "group": "translation"
+   },
+   {
+    "year": 1442,
+    "label": "Council of Florence",
+    "text": "In its decree for union with the Copts, the council repeats the Augustinian list of books.",
+    "group": "council"
+   },
+   {
+    "year": 1522,
+    "label": "Luther's September Testament",
+    "text": "Luther's German New Testament places Hebrews, James, Jude and Revelation unnumbered at the end and calls James 'an epistle of straw' compared with the chief books. He later drops the remark and softens his view of Revelation.",
+    "group": "people"
+   },
+   {
+    "year": 1546,
+    "label": "Council of Trent",
+    "text": "On 8 April 1546 Trent defines the Catholic list, including the deuterocanonical books, and attaches an anathema for those who reject them. The list itself matches Florence.",
+    "group": "council"
+   },
+   {
+    "year": 1563,
+    "label": "Thirty-Nine Articles",
+    "text": "The Church of England's Article VI reads the Apocrypha for example of life but not to establish doctrine, quoting Jerome. The Westminster Confession (1646) goes further and treats them as ordinary human writings.",
+    "group": "council"
+   },
+   {
+    "year": 1672,
+    "label": "Synod of Jerusalem",
+    "text": "An Orthodox synod affirms Wisdom, Judith, Tobit, Sirach and Maccabees as Scripture, rejecting a Calvinist-sounding confession issued under the name of Patriarch Cyril Lucaris.",
+    "group": "council"
+   },
+   {
+    "year": 1714,
+    "label": "First Tamil New Testament",
+    "text": "Bartholomäus Ziegenbalg prints the Tamil New Testament at Tranquebar on India's southeast coast. The Old Testament is completed by Benjamin Schultze in the 1720s and later revised by J. P. Fabricius.",
+    "group": "translation"
+   },
+   {
+    "year": 1896,
+    "label": "Hebrew Sirach found",
+    "text": "Twin sisters Agnes Lewis and Margaret Gibson bring manuscript leaves from Cairo to Cambridge; Solomon Schechter identifies the Hebrew Ben Sira, lost for centuries, from the Cairo Genizah.",
+    "group": "evidence"
+   },
+   {
+    "year": 1947,
+    "label": "Dead Sea Scrolls discovered",
+    "text": "Scrolls are found in caves near Qumran. They include copies of every Hebrew Bible book except Esther, and Hebrew or Aramaic copies of Tobit, Sirach, 1 Enoch and Jubilees.",
+    "group": "evidence"
+   }
+  ]
+ },
+ "gallery": {
+  "title": "People, texts and moments in the story of the canon",
+  "intro": "Filter by colour to see the books and collections, the people, the councils and church traditions, the translations, the manuscripts and evidence, and the ideas about inspiration. Each card says what the person or text contributed and where it is still debated.",
+  "items": [
+   {
+    "id": "g-tanakh",
+    "title": "The Tanakh",
+    "group": "scripture",
+    "summary": "The Jewish Bible in three parts: Law, Prophets, Writings.",
+    "detail": "Jews count 24 books. The Prophets include books Christians call history (Joshua, Judges, Samuel, Kings). The Writings begin with Psalms, the largest book, and end with Chronicles. Protestants have the same content counted as 39 books in a different order.",
+    "refs": [
+     "Luke 24:44",
+     "2 Chr 36:22-23"
+    ],
+    "people": [
+     "Ezra",
+     "the rabbis"
+    ]
+   },
+   {
+    "id": "g-deutero",
+    "title": "The deuterocanonical books",
+    "group": "scripture",
+    "summary": "Books read in Greek-speaking Judaism and by the early church, outside the Hebrew list.",
+    "detail": "Tobit, Judith, Wisdom of Solomon, Sirach, Baruch, 1-2 Maccabees, and additions to Esther and Daniel. Some were written in Hebrew or Aramaic, others in Greek, between about 300 BC and 50 BC. Hebrews 11:35 seems to allude to the martyrs of 2 Maccabees 7, which shows the apostles knew these stories.",
+    "refs": [
+     "Heb 11:35"
+    ],
+    "people": [
+     "Jesus ben Sira",
+     "Judas Maccabeus"
+    ]
+   },
+   {
+    "id": "g-esther",
+    "title": "Esther",
+    "group": "scripture",
+    "summary": "The book that never names God, and the last to be fully settled.",
+    "detail": "The Hebrew text never mentions God, though it speaks of 'the king' constantly. The Talmud (Megillah 7a) records Shmuel saying Esther does not make the hands unclean; Melito's list and Athanasius's canon omit it; no copy has been found at Qumran. The Greek Esther adds prayers that name God. Every Bible today includes it.",
+    "refs": [
+     "Esth 4:14",
+     "Esth 9:26-28"
+    ],
+    "people": [
+     "Shmuel",
+     "Melito of Sardis",
+     "Athanasius",
+     "Luther"
+    ]
+   },
+   {
+    "id": "g-song-eccl",
+    "title": "Song of Songs and Ecclesiastes",
+    "group": "scripture",
+    "summary": "Love poetry and searching doubt, debated by the rabbis.",
+    "detail": "The Mishnah (Yadayim 3:5) records a debate. Rabbi Akiva insisted no one had disputed the Song, calling it 'the Holy of Holies' while all the Writings were holy; if there was a dispute, he said, it was about Ecclesiastes. Both stayed in every Bible.",
+    "refs": [
+     "Song 8:6-7",
+     "Eccl 12:13-14"
+    ],
+    "people": [
+     "Rabbi Akiva"
+    ]
+   },
+   {
+    "id": "g-ezekiel",
+    "title": "Ezekiel and 300 jars of oil",
+    "group": "scripture",
+    "summary": "A prophet whose temple laws seemed to clash with Moses.",
+    "detail": "The Talmud (Shabbat 13b) says Ezekiel would have been withdrawn from use because its temple rules (for example Ezek 46:6) differ from the Law of Moses (Num 28:11). Hananiah ben Hezekiah sat in his upper room with 300 jars of lamp oil until he had reconciled every difference.",
+    "refs": [
+     "Ezek 46:6",
+     "Num 28:11",
+     "Ezek 40:1-4"
+    ],
+    "people": [
+     "Hananiah ben Hezekiah"
+    ]
+   },
+   {
+    "id": "g-disputed-nt",
+    "title": "Hebrews, James, Jude, 2 Peter, Revelation",
+    "group": "scripture",
+    "summary": "The New Testament books doubted somewhere for a long time.",
+    "detail": "Rome long hesitated over Hebrews because its author was unknown; much of the Greek East doubted Revelation; the Syriac church never received 2 Peter, 2-3 John, Jude or Revelation. All were accepted in the West by about 400.",
+    "refs": [
+     "Heb 13:22-25",
+     "Rev 1:1-3",
+     "Jude 1:14-15"
+    ],
+    "people": [
+     "Eusebius",
+     "Dionysius of Alexandria"
+    ]
+   },
+   {
+    "id": "g-ben-sira",
+    "title": "Ben Sira and his grandson",
+    "group": "people",
+    "summary": "A Jerusalem teacher (about 200 BC) and the grandson who translated him.",
+    "detail": "The grandson's preface (about 132 BC) mentions the Law, the Prophets and 'the other books', and admits that translation loses something. The Hebrew original was lost for centuries; leaves were found in the Cairo Genizah in 1896, and further fragments at Qumran and Masada.",
+    "refs": [
+     "Luke 24:44"
+    ],
+    "people": [
+     "Jesus ben Sira",
+     "Agnes Lewis",
+     "Margaret Gibson",
+     "Solomon Schechter"
+    ]
+   },
+   {
+    "id": "g-josephus",
+    "title": "Josephus",
+    "group": "people",
+    "summary": "Jewish priest, general and historian who counted 22 books.",
+    "detail": "He fought Rome in the revolt of 66-70, then wrote history in Rome. *Against Apion* 1.37-43 lists 22 books and says that books after Artaxerxes lacked equal authority because prophecy had ceased. Most scholars match the 22 with the Protestant 39, though which books he meant is not certain.",
+    "refs": [
+     "Mal 4:4-6"
+    ],
+    "people": [
+     "Flavius Josephus"
+    ]
+   },
+   {
+    "id": "g-marcion",
+    "title": "Marcion of Pontus",
+    "group": "people",
+    "summary": "The shipowner who cut the Bible down.",
+    "detail": "He gave the Roman church 200,000 sesterces and got it back when he was expelled (traditionally 144). He rejected the Old Testament and kept an edited Luke and ten letters of Paul. Scholars debate whether he pushed the church to define its New Testament or merely sped up a process already under way.",
+    "refs": [
+     "Rom 15:4",
+     "2 Tim 3:15-16"
+    ],
+    "people": [
+     "Marcion",
+     "Tertullian"
+    ]
+   },
+   {
+    "id": "g-justin",
+    "title": "Justin Martyr",
+    "group": "people",
+    "summary": "Describes Sunday reading about 150 AD.",
+    "detail": "In his *First Apology* 67 he says that on Sunday the 'memoirs of the apostles' or the writings of the prophets are read as long as time permits, then the leader preaches. He was executed in Rome about 165.",
+    "refs": [
+     "1 Tim 4:13"
+    ],
+    "people": [
+     "Justin Martyr"
+    ]
+   },
+   {
+    "id": "g-irenaeus",
+    "title": "Irenaeus of Lyon",
+    "group": "people",
+    "summary": "Defender of the four gospels about 180.",
+    "detail": "As a boy he heard Polycarp, who had known the apostle John. In *Against Heresies* 3.11.8 he compares the four gospels to the four winds and four regions of the world. The image came after the fact: churches already used these four.",
+    "refs": [
+     "John 20:30-31"
+    ],
+    "people": [
+     "Irenaeus",
+     "Polycarp"
+    ]
+   },
+   {
+    "id": "g-muratorian",
+    "title": "The Muratorian Fragment",
+    "group": "evidence",
+    "summary": "An early list in poor Latin, found in Milan.",
+    "detail": "Published by Ludovico Antonio Muratori in 1740 from an 8th-century manuscript. It accepts the four gospels, Acts, 13 letters of Paul, Jude, two (or three) letters of John, Wisdom and Revelation, and the Apocalypse of Peter with reservations. It rejects public reading of the Shepherd of Hermas because it was written recently, when Hermas's brother Pius was bishop of Rome. The date (late 100s or 300s) is debated.",
+    "refs": [
+     "Rev 1:3"
+    ],
+    "people": [
+     "L. A. Muratori",
+     "Albert Sundberg",
+     "Geoffrey Hahneman"
+    ]
+   },
+   {
+    "id": "g-eusebius",
+    "title": "Eusebius of Caesarea",
+    "group": "people",
+    "summary": "The historian who sorted books into piles.",
+    "detail": "In *Church History* 3.25 he lists the accepted books, the disputed ones used by many (James, Jude, 2 Peter, 2-3 John), and the spurious (Shepherd, Apocalypse of Peter, Barnabas). He places Revelation among the accepted 'if it seem proper' and also among the spurious, honestly reporting division.",
+    "refs": [
+     "Jas 1:1"
+    ],
+    "people": [
+     "Eusebius"
+    ]
+   },
+   {
+    "id": "g-athanasius",
+    "title": "Athanasius's Easter letter",
+    "group": "council",
+    "summary": "The first exact 27-book New Testament (367).",
+    "detail": "Exiled five times under four emperors, Athanasius wrote annual letters fixing Easter. His 39th lists our 27 books and calls them 'fountains of salvation'. His Old Testament includes Baruch and the Letter of Jeremiah but not Esther; a third group (Wisdom, Sirach, Esther, Judith, Tobit, the Didache and the Shepherd) is to be read by new believers.",
+    "refs": [
+     "Rev 22:18-19"
+    ],
+    "people": [
+     "Athanasius"
+    ]
+   },
+   {
+    "id": "g-african",
+    "title": "Hippo and Carthage",
+    "group": "council",
+    "summary": "Regional councils whose list shaped the Latin West.",
+    "detail": "Hippo (393) and Carthage (397, again 419) listed the Old Testament with Tobit, Judith, Wisdom, Sirach and two books of Maccabees, and the 27 New Testament books. They asked the church 'across the sea' to confirm. Protestants note they were local councils; Catholics note the list was received across the West.",
+    "refs": [
+     "Acts 15:28"
+    ],
+    "people": [
+     "Augustine",
+     "Aurelius of Carthage"
+    ]
+   },
+   {
+    "id": "g-nicaea",
+    "title": "What Nicaea did not do",
+    "group": "council",
+    "summary": "No list of books was made at Nicaea in 325.",
+    "detail": "Its creed and 20 canons deal with the deity of Christ, Easter and clergy. The idea that Nicaea chose the Bible, or that Constantine suppressed gospels there, is not found in its records and is rejected by historians of every background.",
+    "refs": [
+     "John 1:1-3"
+    ],
+    "people": [
+     "Constantine",
+     "Athanasius",
+     "Arius"
+    ]
+   },
+   {
+    "id": "g-jerome",
+    "title": "Jerome",
+    "group": "people",
+    "summary": "The translator who went back to the Hebrew.",
+    "detail": "He first studied Hebrew in the Syrian desert in the 370s with a converted Jew, then continued in Bethlehem after 386. His preface to Solomon's books says the church reads Judith, Tobit and Maccabees but does not receive them as canonical, and reads Wisdom and Sirach 'for the edification of the people' but not to confirm doctrine. At bishops' request he still translated Tobit and Judith.",
+    "refs": [
+     "Jonah 4:6"
+    ],
+    "people": [
+     "Jerome",
+     "Chromatius",
+     "Heliodorus"
+    ]
+   },
+   {
+    "id": "g-augustine",
+    "title": "Augustine",
+    "group": "people",
+    "summary": "The bishop who trusted what the churches read.",
+    "detail": "In *On Christian Teaching* 2.8 he weighs books by how widely the churches accept them. In *City of God* 18.43 he holds that the Spirit worked in both the Hebrew prophets and the Greek translators. He feared Jerome's version would separate Latin from Greek churches.",
+    "refs": [
+     "Jonah 4:6"
+    ],
+    "people": [
+     "Augustine"
+    ]
+   },
+   {
+    "id": "g-oea",
+    "title": "The gourd at Oea",
+    "group": "evidence",
+    "summary": "A congregation nearly walks out over a plant.",
+    "detail": "Augustine's Letter 71 reports the protest, the appeal to local Jews (who, he says, from ignorance or spite, backed the old reading), and the bishop's retreat to avoid losing his people. Jerome replied that he had followed Aquila and others in using 'ivy', since Latin had no word for kikayon.",
+    "refs": [
+     "Jonah 4:6-10"
+    ],
+    "people": [
+     "Augustine",
+     "Jerome"
+    ]
+   },
+   {
+    "id": "g-septuagint",
+    "title": "The Septuagint",
+    "group": "translation",
+    "summary": "The Greek Old Testament of Jews and early Christians.",
+    "detail": "Its name, from the Latin for seventy, comes from the legend of 72 translators. Philo of Alexandria later said they wrote identical words as if dictated. Apostles often quote it; for example Heb 10:5 follows the Greek of Ps 40:6 ('a body you prepared').",
+    "refs": [
+     "Heb 10:5-7",
+     "Ps 40:6"
+    ],
+    "people": [
+     "Philo of Alexandria"
+    ]
+   },
+   {
+    "id": "g-vulgate",
+    "title": "The Vulgate",
+    "group": "translation",
+    "summary": "The Latin Bible of the West for a thousand years.",
+    "detail": "Mostly Jerome's work. Trent (1546) declared it 'authentic' for public use. It carried both the extra books and Jerome's prefaces doubting them, so both sides of the Reformation could appeal to it.",
+    "refs": [
+     "Neh 8:8"
+    ],
+    "people": [
+     "Jerome"
+    ]
+   },
+   {
+    "id": "g-peshitta",
+    "title": "The Peshitta",
+    "group": "translation",
+    "summary": "The Syriac Bible with a 22-book New Testament.",
+    "detail": "Its name means 'simple' or 'common'. The Assyrian Church of the East still uses 22 New Testament books. This shows that ancient, faithful churches could hold the gospel firmly while differing at the edges.",
+    "refs": [
+     "2 Pet 1:1"
+    ],
+    "people": [
+     "Rabbula of Edessa (traditionally)"
+    ]
+   },
+   {
+    "id": "g-ethiopian",
+    "title": "The Ethiopian canon",
+    "group": "council",
+    "summary": "The largest Bible, with Enoch and Jubilees.",
+    "detail": "The Ethiopian Orthodox Tewahedo Church counts 81 books by tradition (the number is given in its law book, the Fetha Negast), though lists vary. Its Bible preserved 1 Enoch and Jubilees complete in Ge'ez when other churches had lost them.",
+    "refs": [
+     "Jude 1:14-15"
+    ],
+    "people": [
+     "Frumentius"
+    ]
+   },
+   {
+    "id": "g-luther",
+    "title": "Luther and the edges",
+    "group": "people",
+    "summary": "Doubts about Maccabees, James and Revelation.",
+    "detail": "At Leipzig (1519) Johann Eck cited 2 Maccabees 12 for prayers for the dead; Luther answered that Maccabees was not in the Hebrew canon. His 1522 New Testament set four books apart, and his 1534 Bible placed the Apocrypha between the testaments as 'not held equal to Holy Scripture, yet useful and good to read'. He kept and translated them all.",
+    "refs": [
+     "Rom 3:28",
+     "Jas 2:24"
+    ],
+    "people": [
+     "Martin Luther",
+     "Johann Eck",
+     "Cardinal Cajetan"
+    ]
+   },
+   {
+    "id": "g-trent",
+    "title": "Trent, Westminster, Jerusalem",
+    "group": "council",
+    "summary": "The lists become church confessions.",
+    "detail": "Trent (1546) made the longer list Catholic dogma. Anglicans (1563) read the extra books but do not base doctrine on them; the Reformed Westminster Confession (1646) excludes them. The Orthodox Synod of Jerusalem (1672) called them genuine Scripture. These positions still stand.",
+    "refs": [
+     "2 Tim 3:16"
+    ],
+    "people": [
+     "Dositheos of Jerusalem"
+    ]
+   },
+   {
+    "id": "g-dss",
+    "title": "The Dead Sea Scrolls",
+    "group": "evidence",
+    "summary": "Biblical scrolls a thousand years older than any known before.",
+    "detail": "Over 200 biblical manuscripts were found from 1947. They show how carefully the text was copied and also that some books circulated in more than one edition (for example Jeremiah, in a shorter form like the Greek). Psalms scrolls include Psalm 151 and a different order.",
+    "refs": [
+     "Jer 36:32",
+     "Isa 53:11"
+    ],
+    "people": [
+     "Muhammad edh-Dhib",
+     "E. L. Sukenik"
+    ]
+   },
+   {
+    "id": "g-textual",
+    "title": "Textual criticism",
+    "group": "evidence",
+    "summary": "Comparing manuscripts to recover the earliest wording.",
+    "detail": "Canon asks which books; textual criticism asks which wording. Scholars compare thousands of Hebrew, Greek and translated manuscripts. Most differences are small (spelling, word order). A few longer passages are doubted, such as Mark 16:9-20 and John 7:53-8:11, and modern Bibles mark them.",
+    "refs": [
+     "Mark 16:9-20",
+     "John 7:53"
+    ],
+    "people": [
+     "Bruce Metzger",
+     "Emanuel Tov"
+    ]
+   },
+   {
+    "id": "g-amenemope",
+    "title": "The Instruction of Amenemope",
+    "group": "evidence",
+    "summary": "An Egyptian wisdom book echoed in Proverbs.",
+    "detail": "British Museum papyrus 10474, published by E. A. Wallis Budge in the early 1920s. Adolf Erman (1924) showed that Prov 22:17-23:11 closely parallels it and that Prov 22:20 should read 'thirty sayings'. Its composition is usually dated to the Ramesside period (roughly 1300-1075 BC).",
+    "refs": [
+     "Prov 22:20",
+     "Prov 23:5"
+    ],
+    "people": [
+     "E. A. Wallis Budge",
+     "Adolf Erman"
+    ]
+   },
+   {
+    "id": "g-baruch",
+    "title": "Baruch the scribe",
+    "group": "people",
+    "summary": "Wrote Jeremiah's words twice, and complained to God.",
+    "detail": "He wrote the scroll at Jeremiah's dictation, read it in the temple, saw King Jehoiakim burn it, and wrote it again with more added. Jer 45 is God's personal word to him. Later Jewish writers used his name, and the book of Baruch is in Catholic and Orthodox Bibles.",
+    "refs": [
+     "Jer 36:4",
+     "Jer 36:32",
+     "Jer 45:1-5"
+    ],
+    "people": [
+     "Baruch son of Neriah",
+     "Jeremiah",
+     "Jehoiakim"
+    ]
+   },
+   {
+    "id": "g-tertius",
+    "title": "Tertius and Paul's signature",
+    "group": "people",
+    "summary": "The scribe who greets the readers of Romans.",
+    "detail": "Rom 16:22 is the only place where Paul's secretary speaks. Elsewhere Paul takes the pen for a closing greeting in his own hand, as a sign of authenticity.",
+    "refs": [
+     "Rom 16:22",
+     "Gal 6:11",
+     "2 Thess 3:17"
+    ],
+    "people": [
+     "Tertius",
+     "Paul"
+    ]
+   },
+   {
+    "id": "g-hezekiah-men",
+    "title": "The men of Hezekiah",
+    "group": "idea",
+    "summary": "Royal scribes who made a second edition of Proverbs.",
+    "detail": "Prov 25:1 says these proverbs of Solomon were copied by Hezekiah's men, about two and a half centuries after Solomon. With 'Agur' (Prov 30) and 'King Lemuel's mother' (Prov 31), Proverbs openly names several contributors.",
+    "refs": [
+     "Prov 25:1",
+     "Prov 30:1",
+     "Prov 31:1"
+    ],
+    "people": [
+     "Hezekiah",
+     "Agur",
+     "Lemuel"
+    ]
+   },
+   {
+    "id": "g-4ezra",
+    "title": "4 Ezra's dictation story",
+    "group": "idea",
+    "summary": "A late Jewish picture of inspiration as dictation.",
+    "detail": "In *4 Ezra* 14 (about 100 AD; part of 2 Esdras), Ezra drinks a fiery cup and dictates for 40 days to five scribes: 24 books for all and 70 for the wise (some manuscripts have 904 in total). It shows that some ancient Jews imagined inspiration as miraculous dictation.",
+    "refs": [
+     "Neh 8:1-8"
+    ],
+    "people": [
+     "Ezra"
+    ]
+   },
+   {
+    "id": "g-carried",
+    "title": "'Carried along'",
+    "group": "idea",
+    "summary": "Peter's picture of the Spirit and the prophets.",
+    "detail": "In 2 Pet 1:21 the prophets spoke 'carried along' by the Spirit. The same Greek verb (pherō) is used in Acts 27:15-17 for a ship driven by the wind. The crew still worked, but the wind set the course.",
+    "refs": [
+     "2 Pet 1:21",
+     "Acts 27:15"
+    ],
+    "people": [
+     "Peter",
+     "Luke"
+    ]
+   },
+   {
+    "id": "g-ziegenbalg",
+    "title": "Ziegenbalg and the Tamil Bible",
+    "group": "translation",
+    "summary": "Bringing the canon into an Indian language.",
+    "detail": "Ziegenbalg arrived at Tranquebar in 1706, learned Tamil from local teachers, and printed the New Testament in 1714. He died in 1719 having reached Ruth; Schultze completed the Old Testament; Fabricius later produced a revision long valued for its Tamil. Protestant Tamil Bibles have 66 books, Catholic Tamil Bibles 73.",
+    "refs": [
+     "Acts 2:8-11",
+     "Rev 7:9"
+    ],
+    "people": [
+     "Bartholomäus Ziegenbalg",
+     "Benjamin Schultze",
+     "Johann Philipp Fabricius"
+    ]
+   }
+  ]
+ },
+ "compare": {
+  "title": "Five canons side by side",
+  "columns": [
+   "Jewish (Tanakh)",
+   "Protestant",
+   "Catholic",
+   "Eastern Orthodox (Greek)",
+   "Ethiopian Orthodox"
+  ],
+  "rows": [
+   {
+    "label": "Total books",
+    "cells": [
+     "24 (Hebrew Bible only)",
+     "66",
+     "73",
+     "About 76-79, depending on counting",
+     "81 by tradition"
+    ]
+   },
+   {
+    "label": "Old Testament",
+    "cells": [
+     "24 books, same content as Protestant 39",
+     "39",
+     "46",
+     "About 49-51",
+     "About 46-54, lists vary"
+    ]
+   },
+   {
+    "label": "New Testament",
+    "cells": [
+     "Not part of the Jewish Bible",
+     "27",
+     "27",
+     "27",
+     "27 (a broader list adds church-order books)"
+    ]
+   },
+   {
+    "label": "Order of the Old Testament",
+    "cells": [
+     "Law, Prophets, Writings; ends with Chronicles",
+     "Follows the Greek and Latin order; ends with Malachi",
+     "Greek and Latin order; ends with Malachi or 2 Maccabees",
+     "Greek order",
+     "Own order, close to the Greek"
+    ]
+   },
+   {
+    "label": "Tobit, Judith, Wisdom, Sirach, Baruch, 1-2 Maccabees",
+    "cells": [
+     "Not Scripture (Sirach respected and quoted)",
+     "Not canon; Lutherans and Anglicans read them for instruction",
+     "Canon (deuterocanonical)",
+     "Scripture (anagignoskomena)",
+     "Scripture"
+    ]
+   },
+   {
+    "label": "Longer Esther and Daniel",
+    "cells": [
+     "Hebrew forms only",
+     "Hebrew forms only; additions in Apocrypha",
+     "Included",
+     "Included",
+     "Included"
+    ]
+   },
+   {
+    "label": "1 Esdras, 3 Maccabees, Prayer of Manasseh, Psalm 151",
+    "cells": [
+     "No",
+     "No (some in Apocrypha)",
+     "No (some in Vulgate appendix)",
+     "Yes; 4 Maccabees often in appendix",
+     "Several included"
+    ]
+   },
+   {
+    "label": "1 Enoch and Jubilees",
+    "cells": [
+     "No",
+     "No",
+     "No",
+     "No",
+     "Yes"
+    ]
+   },
+   {
+    "label": "Key ancient voices",
+    "cells": [
+     "Josephus; Mishnah; Talmud",
+     "Jerome; Athanasius on the Old Testament",
+     "Augustine; Hippo and Carthage",
+     "Septuagint use; Synod of Jerusalem 1672",
+     "Ge'ez Bible tradition; Fetha Negast"
+    ]
+   },
+   {
+    "label": "How the edges were fixed",
+    "cells": [
+     "Long synagogue use; no single council",
+     "Reformation confessions (1563, 1646)",
+     "Florence (1442), defined at Trent (1546)",
+     "Worship and tradition; no single binding list",
+     "Church tradition and law"
+    ]
+   },
+   {
+    "label": "Main reason for its Old Testament list",
+    "cells": [
+     "These are the books received as Israel's Scripture",
+     "The Bible Jesus and the apostles received from Israel",
+     "The books the church read and listed from early times",
+     "The Bible of the apostles' church in its Greek form",
+     "Its ancient tradition, including books other churches lost"
+    ]
+   },
+   {
+    "label": "Reading of Revelation",
+    "cells": [
+     "Not applicable",
+     "Canon",
+     "Canon",
+     "Canon, but not read in the Divine Liturgy",
+     "Canon"
+    ]
+   }
+  ]
+ },
+ "spectrum": {
+  "title": "How do God and the human writers share the work?",
+  "intro": "This line runs from the view that God dictated every word to passive writers, to the view that the Bible is entirely a human book. Most churches stand in the middle range, holding that the Bible is fully God's word and fully human words. Read each position as its best defenders would put it.",
+  "left": "God dictated every word; the human writers were passive",
+  "right": "Entirely human writings; 'inspired' only as great literature inspires",
+  "stops": [
+   {
+    "pos": 4,
+    "label": "Mechanical dictation",
+    "text": "God supplied the words and the writer simply recorded them. Ancient stories like 4 Ezra 14 and Philo's account of the Septuagint translators picture it this way. Few theologians today hold it, but it is common in popular imagination.",
+    "who": "4 Ezra; Philo on the Septuagint; some popular piety"
+   },
+   {
+    "pos": 12,
+    "label": "Torah from heaven",
+    "text": "In traditional Jewish teaching the Torah was given to Moses directly by God, letter by letter, while the Prophets and Writings were inspired in lesser degrees. The Talmud even imagines God dictating Deut 34 as Moses wrote in tears.",
+    "who": "Orthodox Judaism; Maimonides' eighth principle"
+   },
+   {
+    "pos": 24,
+    "label": "Verbal plenary inerrancy (concursive)",
+    "text": "Every word of the original texts is God's word and without error, yet God worked through the writers' personalities, research and styles. Its defenders explicitly reject dictation: God and the human author both fully write.",
+    "who": "B. B. Warfield; J. I. Packer; Chicago Statement on Biblical Inerrancy (1978); D. A. Carson"
+   },
+   {
+    "pos": 34,
+    "label": "Catholic: God and true human authors",
+    "text": "God is the author of Scripture, and the human writers are 'true authors' who used their own powers. Scripture teaches firmly and without error the truth God wanted recorded for our salvation. The church that received the books interprets them.",
+    "who": "Second Vatican Council, *Dei Verbum* 11 (1965); Joseph Ratzinger"
+   },
+   {
+    "pos": 42,
+    "label": "Orthodox: Scripture within Tradition",
+    "text": "Scripture is the written heart of the church's Tradition, inspired by the Spirit who also guides the church. The question is less 'how did God control the words' than 'how does the church hear Christ in them'.",
+    "who": "Georges Florovsky; John Breck; Kallistos Ware"
+   },
+   {
+    "pos": 50,
+    "label": "Infallible for faith and life",
+    "text": "Scripture is fully trustworthy in all it intends to teach about God, salvation and life, but its inspiration does not guarantee precision in incidental matters of science or history. Many evangelicals hold this alongside a high view of Scripture.",
+    "who": "Fuller Theological Seminary statements; I. Howard Marshall; N. T. Wright (broadly)"
+   },
+   {
+    "pos": 58,
+    "label": "Incarnational model",
+    "text": "Like Christ, the Bible is fully divine and fully human. Its ancient forms, borrowings (such as Amenemope) and editorial history are not embarrassments but how God chose to speak.",
+    "who": "Peter Enns, *Inspiration and Incarnation* (2005); Kenton Sparks"
+   },
+   {
+    "pos": 66,
+    "label": "Witness to the Word",
+    "text": "Jesus Christ is the Word of God; Scripture is the inspired human witness through which God speaks again and again. The Bible 'becomes' God's word as the Spirit uses it.",
+    "who": "Karl Barth; much neo-orthodox theology"
+   },
+   {
+    "pos": 76,
+    "label": "Inspired community",
+    "text": "Inspiration belongs to the whole process: the community's traditions, the writers, the editors and the church that received the books. The canon is the faith community's normative memory.",
+    "who": "Paul Achtemeier; William Abraham; Brevard Childs's canonical approach (in part)"
+   },
+   {
+    "pos": 87,
+    "label": "Inspiring human testimony",
+    "text": "The Bible records human experiences of God, valuable and often profound, but not different in kind from other great religious writings. Its authority is the authority of its witness.",
+    "who": "Friedrich Schleiermacher (in part); Marcus Borg; many liberal Protestants"
+   },
+   {
+    "pos": 97,
+    "label": "Purely historical document",
+    "text": "The Bible is a collection of ancient writings to be studied with ordinary historical methods. Questions of divine inspiration are left aside or denied.",
+    "who": "Secular historians; Bart Ehrman (as a historian)"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "title": "The gourd at Oea: when a translation changes a familiar word",
+   "ref": "Jonah 4:6",
+   "question": "Why did a congregation nearly walk out over one plant, and what does it teach about translation and canon?",
+   "steps": [
+    {
+     "step": "Read the passage",
+     "note": "God makes a plant (Hebrew kikayon) grow to shade Jonah, then sends a worm to kill it (Jonah 4:6-10). The point is God's pity for Nineveh, not botany."
+    },
+    {
+     "step": "See the two renderings",
+     "note": "The Septuagint and the Old Latin said 'gourd'. Jerome, translating from Hebrew about 400, wrote 'ivy' (hedera), following the Greek translator Aquila and others, because Latin had no word for kikayon."
+    },
+    {
+     "step": "Hear what happened",
+     "note": "Augustine's Letter 71 (about 403) says the congregation at Oea, especially the Greeks, protested; the bishop consulted local Jews, who backed the old reading; and he changed it back so as not to lose his congregation."
+    },
+    {
+     "step": "Hear Jerome's reply",
+     "note": "Jerome (his Letter 112) defended 'ivy' and suggested, with some sarcasm, that the Jews had answered so in order to mock the gourd-lovers. Most scholars today think kikayon was the castor-oil plant, so neither word was exact."
+    },
+    {
+     "step": "Draw the lesson",
+     "note": "People attach their faith to familiar wording. Augustine feared new translations would divide churches; Jerome thought accuracy to the Hebrew mattered more. Every Bible translator, including Tamil translators, faces the same choice."
+    }
+   ],
+   "takeaway": "Canon is not only about which books, but also about which wording a community receives. Both accuracy and continuity are real values, and the Oea story shows the cost of ignoring either."
+  },
+  {
+   "title": "Esther: a book that never mentions God",
+   "ref": "Esth 4:14",
+   "question": "Why was Esther doubted by Jews and Christians, and why did it stay?",
+   "steps": [
+    {
+     "step": "Notice the silence",
+     "note": "The Hebrew book never names God, prayer or the temple. Yet Mordecai says deliverance will come 'from another place' (Esth 4:14), and the reversals of the story point to hidden providence."
+    },
+    {
+     "step": "Look at the doubters",
+     "note": "The Talmud (Megillah 7a) reports Shmuel saying Esther does not make the hands unclean. Melito (about 170) and Athanasius (367) left it off their canon lists. No copy has been found among the Dead Sea Scrolls."
+    },
+    {
+     "step": "See the Greek version",
+     "note": "The Greek Esther adds prayers of Mordecai and Esther that name God many times. Catholic and Orthodox Bibles include these additions; Protestant Bibles follow the shorter Hebrew."
+    },
+    {
+     "step": "See why it stayed",
+     "note": "Esther is the basis of Purim, which Jews kept celebrating (Esth 9:26-28). Steady use in worship outlasted the doubts."
+    }
+   ],
+   "takeaway": "The canon was often settled by what communities kept reading, not by abstract tests. Esther's silence about God has become, for many readers, its message: God works even when unseen."
+  },
+  {
+   "title": "Hebrews, James and Revelation: the disputed New Testament books",
+   "ref": "Jas 2:24",
+   "question": "Why were some New Testament books doubted for centuries, and what do the doubts mean today?",
+   "steps": [
+    {
+     "step": "Hebrews",
+     "note": "It names no author. Many in the East thought it was Paul's; Rome hesitated for a long time, as Eusebius reports. By about 400 the West accepted it, with Jerome and Augustine both using it."
+    },
+    {
+     "step": "James",
+     "note": "Little used in the early centuries and listed by Eusebius as disputed. Luther in 1522 thought Jas 2:24 contradicted Paul (Rom 3:28) and called it 'an epistle of straw' compared with the chief books, but kept it in his Bible."
+    },
+    {
+     "step": "Revelation",
+     "note": "Accepted early in the West, but much of the Greek East doubted it after Dionysius of Alexandria questioned its authorship. The Syriac Peshitta lacks it; Orthodox churches accept it but do not read it in the Divine Liturgy."
+    },
+    {
+     "step": "How scholars answer the tension",
+     "note": "Most interpreters today, Protestant and Catholic, argue that James and Paul answer different questions: Paul denies that works of the law earn justification; James denies that a faith without deeds is real faith (Jas 2:17-18)."
+    }
+   ],
+   "takeaway": "Doubt about a book was normal and often regional. The church's final acceptance of all 27 came from long use, and later readers have often found that the 'difficult' books correct one-sided readings of the others."
+  },
+  {
+   "title": "Proverbs and Amenemope: Israel learns from Egypt",
+   "ref": "Prov 22:20",
+   "question": "What does it mean that part of Proverbs parallels an Egyptian wisdom book?",
+   "steps": [
+    {
+     "step": "Read the verse",
+     "note": "Prov 22:20 asks, 'Have not I written to thee excellent things?' (KJV). The Hebrew word was puzzling. Modern versions such as the ESV and NIV read 'thirty sayings'."
+    },
+    {
+     "step": "Meet Amenemope",
+     "note": "An Egyptian teaching in 30 chapters on British Museum papyrus 10474, published in the early 1920s. In 1924 Adolf Erman noted the parallels and the 'thirty'. The text is usually dated to roughly 1300-1075 BC."
+    },
+    {
+     "step": "Compare a saying",
+     "note": "Prov 23:5 says riches make themselves wings and fly away like an eagle toward heaven. Amenemope says riches make themselves wings like geese and fly to the sky. The parallels are densest in Prov 22:17-23:11."
+    },
+    {
+     "step": "Notice what changes",
+     "note": "Prov 22:19 states the purpose: 'That thy trust may be in the LORD.' The Israelite sage keeps the practical advice but points it to Israel's God. Some conservative scholars think both drew on a common stock of wisdom rather than direct borrowing."
+    },
+    {
+     "step": "Connect to the Bible's own view",
+     "note": "Scripture praises Solomon's wisdom as greater than Egypt's (1 Kgs 4:30) and says Moses was trained in Egyptian learning (Acts 7:22). Using and correcting foreign wisdom fits this picture."
+    }
+   ],
+   "takeaway": "Inspiration did not require every sentence to be new. God could guide Israel's sages to take good advice from neighbours, correct it, and place it under trust in the LORD."
+  },
+  {
+   "title": "Baruch: the scribe who wrote Jeremiah's book twice",
+   "ref": "Jer 36:32",
+   "question": "What does Jeremiah 36 show about how a prophetic book came to be?",
+   "steps": [
+    {
+     "step": "Dictation",
+     "note": "In Jehoiakim's fourth year (about 605 BC), Jeremiah dictates all his words to Baruch, who writes them on a scroll (Jer 36:2-4)."
+    },
+    {
+     "step": "Public reading",
+     "note": "Baruch reads the scroll in the temple, and officials bring it to the king (Jer 36:8-21)."
+    },
+    {
+     "step": "Destruction",
+     "note": "Jehoiakim cuts the scroll piece by piece and burns it in the fire (Jer 36:23)."
+    },
+    {
+     "step": "A second, larger edition",
+     "note": "Jeremiah dictates again, and 'there were added besides unto them many like words' (Jer 36:32). The Dead Sea Scrolls and the Septuagint show Jeremiah still circulated in a shorter and a longer form centuries later."
+    },
+    {
+     "step": "The scribe's own word from God",
+     "note": "Jer 45 records Baruch's complaint of weariness and God's reply: do not seek great things for yourself, but your life will be spared. Later books were written under his name, and the book of Baruch is in Catholic and Orthodox Bibles."
+    }
+   ],
+   "takeaway": "The Bible itself shows prophecy becoming a book through a scribe, a second edition and later growth. Believers can see God at work in each stage, including in a tired scribe's complaint."
+  },
+  {
+   "title": "Jude quotes Enoch: when a canonical book cites a non-canonical one",
+   "ref": "Jude 1:14",
+   "question": "If Jude quotes 1 Enoch, should Enoch be in the Bible?",
+   "steps": [
+    {
+     "step": "Read the quotation",
+     "note": "Jude 1:14-15 quotes a prophecy of 'Enoch, the seventh from Adam'. The words match 1 Enoch 1:9, a Jewish work known from Aramaic fragments at Qumran and complete in Ge'ez."
+    },
+    {
+     "step": "Three answers",
+     "note": "Ethiopian Orthodox: Enoch is Scripture, and Jude confirms it. Most other churches: Jude quotes a true saying from a respected book, as Paul quotes Greek poets (Acts 17:28), without making the whole book Scripture. Some early Christians, Jerome reports, doubted Jude because of the quotation."
+    },
+    {
+     "step": "Weigh them",
+     "note": "Quotation alone did not decide canon for any tradition. Use in worship and agreement with the apostolic faith mattered more."
+    }
+   ],
+   "takeaway": "Canon edges were shaped by how books were used, and the same evidence could be read in different ways by sincere churches."
+  }
+ ],
+ "sections": [
+  {
+   "id": "oea",
+   "heading": "A church nearly splits over a plant",
+   "body": "About 403 AD, Augustine, bishop of Hippo in North Africa, wrote to Jerome in Bethlehem about trouble at Oea, a Roman port that is now Tripoli in Libya. The bishop there had begun reading Jerome's new Latin translation, made directly from the Hebrew. Until then Latin Bibles had been translated from the Greek Septuagint.\n\nOne Sunday he read Jonah 4, where God makes a plant grow to shade the sulking prophet. Everyone knew the plant as a gourd. Jerome's version said ivy. According to Augustine (Letter 71), the congregation, especially its Greek members, protested that the translation was false. The bishop asked the local Jewish community what the Hebrew said, and they, 'whether from ignorance or from spite' in Augustine's words, supported the old reading. The bishop changed it back, because he did not want to be left without a congregation.\n\nJerome replied (his Letter 112) that he could guess the problem: the gourd. The Hebrew word kikayon had no Latin equivalent, so he had followed Aquila and other Greek translators who used 'ivy'. He suggested, with some sarcasm, that the local Jews had answered as they did to mock the gourd-lovers. Most scholars today think the kikayon was the castor-oil plant, so neither word was quite right.\n\nThe story opens the whole subject. It shows that people attach their faith to the Bible they know, that translation is never neutral, and that Jerome and Augustine, two great saints, disagreed about the Old Testament in ways that still divide Christians. You can read Jonah's story in the app's [Jonah](/books/jonah) page.",
+   "refs": [
+    "Jonah 4:6-10",
+    "Jonah 4:11"
+   ],
+   "confidence": "scholarly-consensus",
+   "callout": {
+    "kind": "tip",
+    "text": "The quotations here follow the standard English translation of the Augustine-Jerome letters. Jerome's exact wording about 'the gourd' is paraphrased, since translations differ."
+   }
+  },
+  {
+   "id": "defining",
+   "heading": "What 'canon' means and why Bibles differ",
+   "body": "'Canon' comes from a Greek word for a measuring rod. Applied to the Bible it means the list of books a community accepts as Scripture, the rule for its faith and life. Christians do not fully agree on that list. Protestant Bibles have 66 books, Catholic Bibles 73, Greek Orthodox Bibles usually in the mid-70s, and the Ethiopian Orthodox Church counts 81. The Assyrian Church of the East still uses a New Testament of 22 books.\n\nThe disagreements are at the edges. The Law, the Prophets, the Psalms, the four gospels, Acts and Paul's letters are in every one of these Bibles, and they were accepted long before anyone wrote an official list. The differences concern a few books such as Tobit, Judith, Wisdom, Sirach and Maccabees, and in the East a few New Testament books.\n\nThree questions run through this study: Who wrote these books? Who decided which ones count as Scripture? And what was God doing throughout the process? This study does not argue for one canon over another. It explains why each tradition holds its list, so that readers can understand their own Bible and respect others. For the individual books, see the app's [Omitted and Lost Books](/canon) page.",
+   "refs": [
+    "2 Tim 3:16",
+    "Gal 6:16"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "id": "jesus-bible",
+   "heading": "The Bible Jesus read",
+   "body": "After the resurrection Jesus told his disciples that everything written about him 'in the law of Moses, and in the prophets, and in the psalms' must be fulfilled (Luke 24:44). The Jewish Bible is still arranged in three parts: Torah (Law), Nevi'im (Prophets) and Ketuvim (Writings), whose first letters give the name Tanakh. Psalms is the first and largest book of the Writings, so 'the psalms' may stand for the whole third section, though this is debated.\n\nJesus also spoke of the blood of the righteous 'from the blood of righteous Abel unto the blood of Zacharias' (Matt 23:35). Abel's death is in Genesis; Zechariah's is in 2 Chr 24:20-21, and Chronicles is the last book in the Jewish order. Many scholars read this as 'from the first book to the last', which would suggest the Hebrew collection already ran from Genesis to Chronicles. Others point out that Chronicles was not always placed last, so the argument is suggestive rather than certain.\n\nEvidence from outside the Bible fits this picture. About 132 BC, Ben Sira's grandson wrote of 'the law, the prophets and the other books'. About 95 AD Josephus said the Jews had 22 trusted books: five of Moses, thirteen of the prophets and four of hymns and wisdom, and that later books lacked equal authority 'because there hath not been an exact succession of prophets since that time' (*Against Apion* 1.41, Whiston's translation). The 22 probably match the Protestant 39, counted differently. Around the same time *4 Ezra* 14 speaks of 24 public books, the number Jews still use.",
+   "refs": [
+    "Luke 24:44",
+    "Matt 23:35",
+    "2 Chr 24:20-21",
+    "Luke 11:51",
+    "Matt 5:17-18"
+   ],
+   "confidence": "debated",
+   "callout": {
+    "kind": "debate",
+    "text": "Scholars agree the Law and Prophets were fixed by Jesus's time. Whether the Writings were already closed is debated: Roger Beckwith argues for an early closure; Lee McDonald and James Sanders argue that the edges stayed open into the 100s AD."
+   }
+  },
+  {
+   "id": "rabbis",
+   "heading": "Rabbis, scrolls and the books at the edges",
+   "body": "For about a century textbooks said that a 'Council of Jamnia' closed the Hebrew Bible around 90 AD. The idea came from the historian Heinrich Graetz in 1871. In 1964 Jack P. Lewis re-examined the sources and found no council and no decision about a list. Rabbis did gather at Yavneh (Jamnia) after the temple fell in 70 AD, and they argued about a few books, but the 'council' is now generally regarded as a myth.\n\nThe rabbis expressed a book's holiness by saying it 'defiles the hands': touching the scroll required washing afterwards. The Talmud (Shabbat 14a) explains the strange rule. Priests stored holy food beside the scrolls, mice attracted by the food damaged the scrolls, and the sages declared the scrolls unclean to keep the two apart.\n\nA few books were debated. The Mishnah (Yadayim 3:5, about 200 AD) records Rabbi Akiva insisting that no one had ever disputed the Song of Songs, 'for all the Writings are holy, but the Song of Songs is the Holy of Holies', and adding that any dispute had been about Ecclesiastes. The Talmud (Shabbat 13b) says Ezekiel would have been withdrawn because its temple laws clashed with Moses, until Hananiah ben Hezekiah worked through them with 300 jars of oil. Of Esther, Shmuel said it does not defile the hands (Megillah 7a); Esther never mentions God, no copy of it has been found at Qumran, and Melito's Christian list of about 170 lacks it. Every one of these books stayed in.\n\nThe Dead Sea Scrolls, found from 1947, add depth. They contain copies or fragments of every Hebrew Bible book except Esther, often in more than one edition, as well as books like Tobit, Sirach, 1 Enoch and Jubilees. They show both how carefully the core was preserved and that, in some groups, the edges were still open around the time of Jesus.",
+   "refs": [
+    "Song 8:6-7",
+    "Eccl 12:12-14",
+    "Ezek 46:6",
+    "Num 28:11",
+    "Esth 4:14"
+   ],
+   "confidence": "scholarly-consensus",
+   "callout": {
+    "kind": "myth",
+    "text": "Myth: 'The Council of Jamnia closed the Jewish canon in 90 AD.' There is no evidence of such a council. The Hebrew canon was settled by long use; rabbis debated only a few books."
+   }
+  },
+  {
+   "id": "septuagint",
+   "heading": "The Septuagint, the extra books, Jerome and Augustine",
+   "body": "In the 200s BC Jews in Alexandria translated the Law into Greek, and the other books followed over the next century or more. The translation is called the Septuagint, from the Latin for seventy, after the legend in the *Letter of Aristeas* of 72 translators, six from each tribe. Philo later said they all produced the same words independently. The legend first concerned only the Law.\n\nGreek scrolls came to travel with Jewish books from between Ezra and Jesus: Tobit, Judith, Wisdom of Solomon, Sirach, Baruch, 1-2 Maccabees and additions to Daniel and Esther. Ben Sira's grandson, who translated Sirach, warned that things said in Hebrew do not have the same force in another language. His grandfather's Hebrew was lost for centuries until leaves were identified from the Cairo Genizah in 1896, after twin sisters Agnes Lewis and Margaret Gibson brought them to Cambridge; more turned up at Qumran and Masada.\n\nThe church grew up in the Greek-speaking world and read this Greek Old Testament. The apostles often quote it. But the great Greek codices of the 300s-400s do not even agree on the edges: Codex Vaticanus has no Maccabees, Codex Sinaiticus has 1 and 4 Maccabees, and Codex Alexandrinus has all four.\n\nJerome, who began Hebrew in the Syrian desert in the 370s and continued in Bethlehem, decided the Latin church should translate the Old Testament from the Hebrew. He placed books not in the Hebrew Bible in a separate class: the church reads them 'for the edification of the people', not to confirm doctrine. Yet at the request of two bishops he translated Tobit in a single day, with a helper turning the Aramaic into Hebrew aloud while Jerome dictated Latin. Augustine took the other view. The books the churches had long read mattered because the churches had read them, and he believed the same Spirit worked in the Greek translators as in the prophets (*City of God* 18.43). Protestants later stood roughly where Jerome stood on the Old Testament; Catholics and Orthodox roughly where Augustine stood. The line was drawn more than a thousand years before Luther.",
+   "refs": [
+    "Acts 8:30-35",
+    "Heb 10:5-7",
+    "Heb 11:35"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "id": "marcion-nt",
+   "heading": "Marcion and the making of the New Testament",
+   "body": "For the first Christians 'Scripture' meant the Old Testament. When Paul says 'all scripture is given by inspiration of God' he refers to the sacred writings Timothy had known from childhood (2 Tim 3:15-16). But the apostles' letters were read aloud from the start, and 2 Pet 3:16 puts Paul's letters alongside 'the other scriptures'. About 150 AD Justin Martyr says that on Sundays the 'memoirs of the apostles' or the prophets were read as long as time allowed.\n\nMarcion, a wealthy shipowner from Pontus, gave the Roman church 200,000 sesterces, a fortune when a soldier earned roughly a thousand a year. He taught that the creator God of the Old Testament was a lesser god than the Father of Jesus. He rejected the Old Testament and kept only an edited Luke and ten edited letters of Paul. The Roman church expelled him (traditionally in 144) and returned his gift. Many scholars, following Adolf von Harnack, think he forced other churches to define their own collection; others, such as John Barton, think the process was already under way. In either case the answer was the same: Paul cannot be kept and Moses thrown out.\n\nAbout 180 Irenaeus of Lyon, a student of Polycarp who had known John, defended exactly four gospels. The Muratorian Fragment, most likely from the late 100s though some date it to the 300s, accepts most of our New Testament and the Wisdom of Solomon, and refuses public reading to the Shepherd of Hermas because it was written recently. The questions were consistent: Is the book early? Is it linked to the apostles? Does it agree with the faith handed down? Is it used by churches everywhere?\n\nAbout 325 Eusebius sorted the books into accepted, disputed and spurious. Revelation appears in two piles; Rome doubted Hebrews; James, Jude, 2 Peter and 2-3 John were disputed but used by many. In 367 Athanasius's Easter letter listed exactly our 27 books for the first time, calling them 'fountains of salvation'. Councils at Hippo (393) and Carthage (397 and 419), with Augustine taking part, gave the same 27 and a wider Old Testament, and asked the church overseas to confirm it. Their list became the Bible of the Latin West. The course lesson [How the Bible Was Formed](/course/how-it-was-formed) walks through these steps.",
+   "refs": [
+    "2 Tim 3:15-16",
+    "2 Pet 3:15-16",
+    "Col 4:16",
+    "1 Tim 5:18",
+    "Luke 10:7"
+   ],
+   "confidence": "scholarly-consensus",
+   "callout": {
+    "kind": "myth",
+    "text": "Myth: 'The Council of Nicaea chose the books of the Bible.' Nicaea (325) dealt with the deity of Christ, the date of Easter and church rules. None of its decisions mention a list of books."
+   }
+  },
+  {
+   "id": "east",
+   "heading": "The East goes its own way",
+   "body": "The Greek, Syriac, Coptic and Ethiopian churches did not hold a single council to fix their lists, and their Bibles still differ at the edges. The Syriac Peshitta, from about the 400s, has a New Testament of 22 books without 2 Peter, 2-3 John, Jude and Revelation. The Assyrian Church of the East still reads those 22.\n\nEastern Orthodox churches read the Old Testament in its Septuagint form, usually including 1 Esdras, 3 Maccabees, the Prayer of Manasseh and Psalm 151, with 4 Maccabees often in an appendix. They accept Revelation as Scripture, yet it is still never read in the Divine Liturgy. Russian and Slavonic Bibles also include 2 and 3 Esdras in their numbering.\n\nThe Ethiopian Orthodox Tewahedo Church traditionally counts 81 books, a number given in its law book, the Fetha Negast, though the books that make up the 81 vary between lists. It includes 1 Enoch and Jubilees, which Jews had copied widely before Jesus (many copies were found at Qumran) and which survive complete only in Ge'ez. Jude 1:14-15 quotes 1 Enoch.\n\nSo who finally settled the question for everyone? No one did. Each church received its Bible through its own worship and history, and all of them share the same core.",
+   "refs": [
+    "Jude 1:14-15",
+    "Rev 1:3",
+    "2 Pet 1:1"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "id": "reformation",
+   "heading": "Reformation: Luther, Trent and the confessions",
+   "body": "Through the Middle Ages the Latin West followed Augustine's list, which the Council of Florence wrote out again in 1442. Jerome's doubts never fully disappeared. In the 1530s Cardinal Cajetan, who had interviewed Luther at Augsburg in 1518, wrote that Judith, Tobit and Maccabees were not canonical for confirming matters of faith, citing Jerome.\n\nAt Leipzig in 1519 Johann Eck cited 2 Maccabees 12, where Judas Maccabeus has an offering made for fallen soldiers, to support prayers for the dead. Luther answered that Maccabees was not in the Hebrew canon. To Catholics this looked like rejecting a book because it disagreed with him; to Luther it was a return to Jerome and the Hebrew Bible. In his 1522 German New Testament he numbered Matthew to 3 John and placed Hebrews, James, Jude and Revelation at the end unnumbered. He called James 'an epistle of straw' compared with the chief books, and said he could not find Revelation apostolic or prophetic. The 'straw' remark was dropped from editions after 1537, and in 1530 he wrote a new, more positive preface to Revelation. His complete Bible of 1534 put the extra Old Testament books between the testaments as 'Apocrypha: books not held equal to Holy Scripture, yet useful and good to read'.\n\nThe responses fixed the positions that still stand. The Council of Trent (8 April 1546) listed the books, the same list as Florence, and pronounced anathema on anyone who rejects them. The Church of England's Article VI (1563), quoting Jerome, reads the Apocrypha 'for example of life and instruction of manners' but not to establish doctrine. The Westminster Confession (1646) says they are no part of the canon. The Orthodox Synod of Jerusalem (1672) affirmed them as genuine Scripture, rejecting a Calvinist-sounding confession issued under the name of Patriarch Cyril Lucaris. The 1611 King James Version printed the Apocrypha; most Protestant Bibles dropped it in the 1800s, largely through the policy of Bible societies.",
+   "refs": [
+    "Rom 3:28",
+    "Jas 2:24",
+    "Jas 2:17-18",
+    "Heb 11:35"
+   ],
+   "confidence": "scholarly-consensus",
+   "callout": {
+    "kind": "myth",
+    "text": "Myth: 'Luther removed books from the Bible.' He questioned some books and grouped the Apocrypha separately, but his 1534 Bible printed every one of them, as did the 1611 KJV."
+   }
+  },
+  {
+   "id": "church-bible",
+   "heading": "Which came first, the church or the Bible?",
+   "body": "Beneath the argument over particular books lies a bigger question. Catholics answer that the church came first: Jesus gathered disciples and left no writings; the church preached for a generation before most of the New Testament was written, then copied, read and finally listed the books. The Spirit who inspired the books guided the church that recognised them. Augustine wrote that he would not believe the gospel unless moved by the authority of the Catholic Church (*Against the Letter of Mani called Fundamental* 5).\n\nProtestants answer that the books were God's word from the day they were written; the church recognised what was already there, as sheep recognise the shepherd's voice (John 10:27). Calvin said Scripture shows its truth as clearly as white and black show their colour (*Institutes* 1.7.2). Recent evangelical scholars such as Michael Kruger add that the books carried authority from the start, and the church's reception was a response to it.\n\nThe Orthodox see Scripture as the written heart of the church's Tradition: the canon is what the church has read aloud in worship for two thousand years, which is why they never fixed the edges as Trent did. Jewish teachers likewise see their Bible as settled by long reading, not by a meeting. Faithful, intelligent people hold each of these positions. Many now say the two cannot be separated: God's word created the church, and the church received and handed on God's word.",
+   "refs": [
+    "John 10:27",
+    "1 Tim 3:15",
+    "Eph 2:20",
+    "2 Thess 2:15"
+   ],
+   "confidence": "debated",
+   "callout": {
+    "kind": "debate",
+    "text": "A useful distinction: Catholics speak of the church 'defining' the canon; many Protestants speak of the church 'recognising' it; both agree the church did not create the books' inspiration."
+   }
+  },
+  {
+   "id": "inspiration",
+   "heading": "What inspiration is, and what it is not",
+   "body": "Many Christians picture inspiration as dictation: God takes over the writer's hand. Ancient stories encourage this. In *4 Ezra* 14 Ezra drinks a fiery cup and dictates 94 books in 40 days to five scribes; Philo says the Septuagint translators wrote identical words as though prompted by an invisible voice; the Talmud (Bava Batra 15a) records the view of Rabbi Shimon that God dictated the account of Moses's death and Moses wrote it in tears, while another rabbi says Joshua wrote the last eight verses.\n\nThe Bible describes its own writing differently. God spoke 'at sundry times and in divers manners' (Heb 1:1); the Greek opening words stress many parts and many ways. Luke researched eyewitness accounts before writing an orderly account (Luke 1:1-4). Paul forgets whom he baptised and says so (1 Cor 1:14-16). Tertius, Paul's scribe, adds his own greeting (Rom 16:22), and Paul writes a few lines in his own hand (Gal 6:11). Ezek 1:1-3 moves from 'I' to a third-person editorial note and back.\n\nTwo key texts describe the result rather than the mechanics. 'All scripture is given by inspiration of God', literally 'God-breathed' (2 Tim 3:16): it is the finished writing that is God-breathed. And the prophets 'spake as they were moved by the Holy Ghost' (2 Pet 1:21): the verb (pherō) is the one Luke uses for a ship 'driven' by the wind (Acts 27:15, 27:17). The sailors still worked the ropes, but the wind decided the course. Nearly all major Christian traditions, including inerrantist evangelicals, Catholics and Orthodox, reject mechanical dictation and say God worked through the writers' own minds and styles. The topic study [Biblical hermeneutics](/topics/hermeneutics) explores how this shapes reading.",
+   "refs": [
+    "2 Tim 3:16",
+    "2 Pet 1:20-21",
+    "Heb 1:1-2",
+    "Luke 1:1-4",
+    "1 Cor 1:14-16",
+    "Rom 16:22",
+    "Gal 6:11",
+    "Ezek 1:1-3",
+    "Acts 27:15"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "id": "editors",
+   "heading": "Editors, collections and borrowed wisdom",
+   "body": "The Bible had editors, and it often shows their work. Jeremiah dictated to Baruch; when King Jehoiakim burned the scroll, Jeremiah dictated it again 'and there were added besides unto them many like words' (Jer 36:32). The Septuagint and Dead Sea Scrolls show that Jeremiah circulated in a shorter and a longer form. Ps 72:20 says 'The prayers of David the son of Jesse are ended', a note closing an earlier collection, left in place even though more psalms of David follow. The Psalter is five books joined together.\n\nProv 25:1 says these are proverbs of Solomon 'which the men of Hezekiah king of Judah copied out', about 250 years after Solomon. Prov 30 is 'the words of Agur the son of Jakeh', otherwise unknown, and Prov 31 'the words of king Lemuel, the prophecy that his mother taught him'. The Hebrew may also mean 'Lemuel, king of Massa', a tribe descended from Ishmael (Gen 25:14), so Lemuel may not have been an Israelite.\n\nProv 22:17 opens 'the words of the wise', and Prov 22:20 asks, in modern versions, 'Have I not written for you thirty sayings?' In the early 1920s the British Museum published the Egyptian *Instruction of Amenemope*, a teaching in 30 chapters, and in 1924 Adolf Erman showed its close parallels with Prov 22:17-23:11. Both say riches grow wings and fly to the sky (Prov 23:5). Most scholars think Proverbs adapted Amenemope, which is older (usually dated about 1300-1075 BC); some argue for a shared tradition. Proverbs states its own aim: 'That thy trust may be in the LORD' (Prov 22:19). It keeps the advice and redirects it to Israel's God. Moses, after all, was 'learned in all the wisdom of the Egyptians' (Acts 7:22).",
+   "refs": [
+    "Jer 36:32",
+    "Ps 72:20",
+    "Prov 25:1",
+    "Prov 30:1",
+    "Prov 31:1",
+    "Prov 22:17-21",
+    "Prov 23:4-5",
+    "Acts 7:22"
+   ],
+   "confidence": "scholarly-consensus",
+   "callout": {
+    "kind": "debate",
+    "text": "The direction of borrowing is now widely accepted (Amenemope first), but the extent is debated. The closest parallels are in Prov 22:17-23:11, not across the whole section to Prov 24:22."
+   }
+  },
+  {
+   "id": "providence",
+   "heading": "Providence: God preparing the writers",
+   "body": "The Bible places God's part of the work before the writer is born. God tells Jeremiah, 'Before I formed thee in the belly I knew thee... I ordained thee a prophet unto the nations' (Jer 1:5). Paul says God 'separated me from my mother's womb' (Gal 1:15). On this view God chose and shaped each person through birthplace, teachers, languages, experiences and losses, so that when they wrote in their own words the result was what God intended. No hand needed to be taken over.\n\nPaul was born in Tarsus, a Greek city (Acts 21:39), trained under Gamaliel in Jerusalem (Acts 22:3), held Roman citizenship (Acts 22:25-28), and had persecuted the church, which shapes how he writes about grace. Amos was a herdsman and a dresser of sycamore fruit (Amos 7:14); when he describes a shepherd rescuing 'two legs, or a piece of an ear' from a lion (Amos 3:12), he echoes the law that a shepherd must bring back the remains of a torn animal as proof (Exod 22:13). Moses was trained in Egyptian learning (Acts 7:22).\n\nThis picture of providence is held across traditions, though they explain it differently. Reformed theologians such as B. B. Warfield described it as 'concursus': God and the human author both fully act. Catholic teaching calls the writers 'true authors'. Critical scholars may not share the theological claim but agree that the books bear the clear marks of their writers' lives and times.",
+   "refs": [
+    "Jer 1:5",
+    "Gal 1:15",
+    "Acts 21:39",
+    "Acts 22:3",
+    "Amos 7:14",
+    "Amos 3:12",
+    "Exod 22:13",
+    "Acts 7:22"
+   ],
+   "confidence": "debated"
+  },
+  {
+   "id": "baruch-beyond",
+   "heading": "The last word: Baruch, and the Bible in new languages",
+   "body": "Baruch, the scribe who wrote Jeremiah's book twice, has a chapter of his own. Jer 45 is five verses, dated to the year he wrote the first scroll. He complained: 'Woe is me now! for the LORD hath added grief to my sorrow.' God answered that he was breaking down what he had built, and asked, 'Seekest thou great things for thyself? seek them not', but promised to spare his life. Baruch was later taken to Egypt with Jeremiah (Jer 43:6-7), and the Bible says no more about him. Later writers used his name, and the book of Baruch is in Catholic and Orthodox Bibles. The scribe became part of the canon debate himself. See the app's [Jeremiah](/books/jeremiah) page.\n\nThe story of the canon continues wherever the Bible enters a new language. In 1714 the German missionary Bartholomäus Ziegenbalg printed a Tamil New Testament at Tranquebar, one of the first printed Scriptures in any Indian language. Benjamin Schultze completed the Old Testament in the 1720s, and Johann Philipp Fabricius later produced a revision valued for its Tamil. Tamil Protestant Bibles follow the 66-book list and Tamil Catholic Bibles the 73-book list, so the old debate between Jerome and Augustine lives on in Tamil too. Like Jerome at Oea, Tamil translators have had to decide how to render words with no exact equivalent.\n\nCanon (which books) is different from textual criticism (which wording). Scholars compare thousands of manuscripts to recover the earliest text; most differences are minor, and modern Bibles note the few significant ones. The app's [Bible History](/bible-history) page traces manuscripts and translations in more detail.\n\nThe Bible was written by Moses, David, Isaiah, Paul, Luke and John, and also by Baruch, Tertius, the men of Hezekiah, Agur, Lemuel's mother, and unnamed editors, over more than a thousand years. Most did not know they were writing a Bible. Christians believe that behind each of them God was at work, so that the whole is both fully human and fully God's word.",
+   "refs": [
+    "Jer 45:1-5",
+    "Jer 43:6-7",
+    "Jer 36:32",
+    "Acts 2:8-11",
+    "Rev 7:9"
+   ],
+   "confidence": "scholarly-consensus",
+   "callout": {
+    "kind": "tradition",
+    "text": "Jewish and Christian legends later made Baruch a prophet and visionary: books called 2 Baruch, 3 Baruch and 4 Baruch were written in his name; 4 Baruch (Paralipomena of Jeremiah) is in the Ethiopian Bible."
+   }
+  }
+ ],
+ "links": [
+  {
+   "to": "/canon",
+   "label": "Omitted and Lost Books: the status of every disputed book"
+  },
+  {
+   "to": "/bible-history",
+   "label": "Bible History: manuscripts and translations"
+  },
+  {
+   "to": "/course/how-it-was-formed",
+   "label": "Course lesson: How the Bible Was Formed"
+  },
+  {
+   "to": "/topics/hermeneutics",
+   "label": "Topic study: Biblical hermeneutics"
+  },
+  {
+   "to": "/books/jeremiah",
+   "label": "The book of Jeremiah (Baruch the scribe)"
+  },
+  {
+   "to": "/books/jonah",
+   "label": "The book of Jonah (the gourd)"
+  }
+ ],
+ "misreadings": [
+  {
+   "topic": "'The Council of Nicaea chose the books of the Bible'",
+   "popular": "In 325 the emperor Constantine and the bishops at Nicaea voted on which books to include and suppressed the rest. Novels and online videos repeat this.",
+   "inContext": "The surviving creed and 20 canons of Nicaea deal with the deity of Christ, the date of Easter and church order. No list of books appears. Lists came from bishops and regional councils, such as Athanasius (367) and Hippo (393), and they recorded what churches already read. The story seems to grow from a late legend and from modern fiction.",
+   "defence": "Historians of every background, Christian and secular (for example Bruce Metzger and Bart Ehrman), agree Nicaea did not set the canon. Traditional scholars add that the core books were in use two centuries before Nicaea, so no emperor could have created the collection.",
+   "whyItMatters": "If Christians believe the canon was imposed by politics, they may distrust the Bible; if critics believe it, they may dismiss it. Knowing the real process lets both sides argue about real evidence.",
+   "refs": [
+    "John 1:1-3",
+    "2 Pet 3:15-16"
+   ],
+   "scholars": [
+    "Bruce Metzger",
+    "Bart D. Ehrman",
+    "Michael J. Kruger"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "topic": "'Catholics added books to the Bible' or 'Protestants removed books'",
+   "popular": "Each side says the other changed the Bible: Catholics supposedly added the Apocrypha at Trent, or Protestants supposedly cut seven books out.",
+   "inContext": "Both lists are older than the Reformation. Jerome (about 400) held the shorter Old Testament; Augustine and the councils of Hippo and Carthage held the longer. Florence repeated the longer list in 1442, Trent defined it in 1546. Luther and the KJV printed the extra books separately rather than deleting them.",
+   "defence": "Protestant scholars such as Roger Beckwith argue the shorter list is the one Jesus received from Israel. Catholic scholars such as Gary Michuta argue the longer list is the one the early church read. Both agree the debate is ancient, not a Reformation invention.",
+   "whyItMatters": "It turns a charge of bad faith into a real historical question that sincere Christians have disagreed on for 1,600 years.",
+   "refs": [
+    "Luke 24:44",
+    "Heb 11:35"
+   ],
+   "scholars": [
+    "Roger Beckwith",
+    "Gary Michuta",
+    "Edmon Gallagher",
+    "John Meade"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "topic": "'The Council of Jamnia closed the Hebrew Bible about 90 AD'",
+   "popular": "After the temple fell, the rabbis met at Jamnia and fixed the Jewish canon, partly to exclude Christian writings and Greek books.",
+   "inContext": "Graetz proposed this in 1871. Jack P. Lewis (1964) and later scholars found no council and no canon decision; the sources show a school debating a few books, mainly Song of Songs and Ecclesiastes. The Hebrew canon was settled by long use.",
+   "defence": "Conservative scholars such as Roger Beckwith argue the Hebrew canon was effectively settled before Jesus; others such as Lee McDonald think the edges stayed open longer. Both reject the council theory.",
+   "whyItMatters": "The myth is often used either to say Jews 'closed' the canon against Christians or that the canon was late. Neither follows from the evidence.",
+   "refs": [
+    "Song 1:1",
+    "Eccl 1:1"
+   ],
+   "scholars": [
+    "Jack P. Lewis",
+    "Roger Beckwith",
+    "Lee Martin McDonald"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "topic": "'Inspiration means God dictated the Bible word by word'",
+   "popular": "The writers were like secretaries taking dictation, so their personalities, research and editing play no part.",
+   "inContext": "The Bible shows research (Luke 1:1-4), memory lapses (1 Cor 1:16), scribes (Rom 16:22), editors (Prov 25:1, Ps 72:20) and adapted foreign wisdom (Prov 22:17-23:11). 2 Pet 1:21 says the writers were 'carried along', active within the Spirit's movement.",
+   "defence": "Leading inerrantists such as B. B. Warfield, J. I. Packer and the Chicago Statement (1978) explicitly deny dictation. They hold that God so prepared and guided the writers that their freely written words are fully God's words. Catholic and Orthodox teaching agrees on 'true human authors'.",
+   "whyItMatters": "A dictation view can be shaken by finding human fingerprints in the Bible. Seeing those fingerprints as part of God's way of working lets readers take both sides seriously.",
+   "refs": [
+    "Luke 1:1-4",
+    "1 Cor 1:14-16",
+    "2 Pet 1:21",
+    "2 Tim 3:16"
+   ],
+   "scholars": [
+    "B. B. Warfield",
+    "J. I. Packer",
+    "Peter Enns"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "topic": "'Luther threw James out of the Bible'",
+   "popular": "Luther rejected James because it disagreed with justification by faith, and called it straw.",
+   "inContext": "In 1522 he moved James, Hebrews, Jude and Revelation to the end without numbers and called James 'an epistle of straw' compared with the chief books. He never removed it, preached from it, and the remark was dropped after 1537.",
+   "defence": "Lutheran and Reformed scholars today read James and Paul as complementary: Paul rejects works of the law as the ground of justification; James rejects a faith with no deeds (Jas 2:17-18). Most Protestant churches have never shared Luther's doubts.",
+   "whyItMatters": "It shows that a great reformer could hold an honest doubt without cutting a book, and that later readers corrected him.",
+   "refs": [
+    "Jas 2:24",
+    "Rom 3:28",
+    "Jas 2:17-18"
+   ],
+   "scholars": [
+    "Timothy George",
+    "Douglas Moo"
+   ],
+   "confidence": "scholarly-consensus"
+  },
+  {
+   "topic": "'The early church hid or banned better gospels'",
+   "popular": "Gospels like Thomas or Mary were equally old and authentic but were suppressed by bishops who wanted power.",
+   "inContext": "Most such works are dated to the 100s-200s or later, after the four gospels were in wide use. Irenaeus (about 180) already treats the four as established. Some later gospels were rejected because they taught a different God or a Christ who did not truly suffer.",
+   "defence": "Scholars from different camps, for example Simon Gathercole and Charles Hill, argue the four were received early on their own merits. Critical scholars such as Ehrman stress real diversity in early Christianity, but most agree the four were the earliest and most widely used.",
+   "whyItMatters": "It helps readers weigh claims about 'lost gospels' by dates and evidence rather than by suspicion.",
+   "refs": [
+    "Luke 1:1-4",
+    "John 20:30-31",
+    "Gal 1:8"
+   ],
+   "scholars": [
+    "Simon Gathercole",
+    "Charles E. Hill",
+    "Bart D. Ehrman"
+   ],
+   "confidence": "debated"
+  }
+ ],
+ "views": [
+  {
+   "name": "Catholic: the church defines the canon",
+   "who": "Council of Trent; *Dei Verbum* (1965); Yves Congar; Scott Hahn; Gary Michuta",
+   "summary": "The Spirit who inspired the books guided the church to recognise them. The longer Old Testament was read in the early church, listed at Hippo and Carthage, repeated at Florence and defined at Trent. Scripture and Tradition, interpreted by the church's teaching office, belong together.",
+   "strengths": "Matches the historical fact that the church read, copied and listed the books; explains why the early church's Greek Bible included the extra books; gives a clear, settled list.",
+   "critiques": "Protestants point to Jerome and others who doubted the extra books, and argue that recognising authority is different from conferring it. Some ask why it took until 1546 to make the list dogma."
+  },
+  {
+   "name": "Eastern Orthodox: Scripture within Tradition",
+   "who": "Synod of Jerusalem (1672); Georges Florovsky; John Breck; Kallistos Ware",
+   "summary": "Scripture is the written heart of the church's living Tradition. The canon is what the church has read in worship, especially the Septuagint Old Testament. The edges were never defined by one council, so national Bibles differ slightly.",
+   "strengths": "Fits the way the canon actually formed through worship; honours the Greek Bible of the apostles; comfortable with slight variety.",
+   "critiques": "Protestants and Catholics ask how unclear edges can guide doctrine; some Orthodox scholars themselves note the tension between the 1672 synod and earlier Fathers who followed the shorter list."
+  },
+  {
+   "name": "Protestant: self-authenticating Scripture",
+   "who": "John Calvin; Westminster Confession; Herman Bavinck; Michael J. Kruger",
+   "summary": "The books were God's word from the moment they were written. The church recognised the canon by the Spirit's witness and the books' qualities, but did not make it. For the Old Testament, Protestants follow the Hebrew canon Jesus received from Israel, as Jerome did.",
+   "strengths": "Keeps Scripture above the church; has strong ancient support for the shorter Old Testament (Josephus, Jerome, Melito, Athanasius); explains why the core was received so early.",
+   "critiques": "Catholics and Orthodox ask how Christians can know the list without trusting the church that formed it, and note that the early church widely read the extra books."
+  },
+  {
+   "name": "Lutheran and Anglican: a graded canon",
+   "who": "Martin Luther; Martin Chemnitz; the Thirty-Nine Articles",
+   "summary": "Some books are fully canonical; the Apocrypha are read for example and instruction but not to establish doctrine. Luther and Chemnitz also distinguished undisputed and once-disputed New Testament books.",
+   "strengths": "Matches the honest uncertainty of the early church; keeps the extra books in use without basing doctrine on them.",
+   "critiques": "Reformed critics say it blurs the line between God's word and human words; Catholics say it lets individuals rank books by their theology."
+  },
+  {
+   "name": "Jewish: the Tanakh settled by use",
+   "who": "Mishnah and Talmud; Sid Z. Leiman; modern Jewish scholarship",
+   "summary": "The 24 books were received as Israel's Scripture through long synagogue use. Rabbis debated only a few books at the edges. Jewish tradition regards prophecy as having ended with the early Second Temple period, so later books were not added.",
+   "strengths": "Rests on Israel's own continuous tradition; explains Josephus, the three-part shape and the early stability of the core.",
+   "critiques": "Christians note that some Jews before 70 AD read further books (Qumran, Alexandria), and that the New Testament itself claims new revelation."
+  },
+  {
+   "name": "Critical-historical: a long, contingent process",
+   "who": "Lee Martin McDonald; James Sanders; John Barton; Bart D. Ehrman",
+   "summary": "Canon formation was a gradual human process shaped by worship, controversy and politics. The core emerged early, but the edges stayed fluid for centuries, and the process could have gone differently.",
+   "strengths": "Takes all the evidence seriously, including variety in early lists and manuscripts; avoids reading later certainty back into earlier times.",
+   "critiques": "Believers reply that a gradual process can still be guided by God; conservative scholars argue the evidence for an early core is stronger than some critics allow."
+  },
+  {
+   "name": "Canonical approach",
+   "who": "Brevard Childs; Christopher Seitz",
+   "summary": "The final shape of the canon, including its editing and arrangement, is itself the meaning communities received. Interpreters should read each book in the light of the whole collection, not only in its reconstructed original setting.",
+   "strengths": "Takes editors and collectors seriously as part of the message; bridges critical study and faithful reading.",
+   "critiques": "Critics ask which community's canon is the 'final form', since canons differ; some say it can play down historical questions."
+  }
+ ],
+ "practice": [
+  {
+   "title": "Open three Bibles",
+   "steps": [
+    "Find a Protestant, a Catholic and if possible an Orthodox or Ethiopian Bible (printed or online).",
+    "Compare their contents pages and list the books found in one but not another.",
+    "Use the decision tree on this page to identify each list.",
+    "Discuss: what do all three share, and how much is different?"
+   ]
+  },
+  {
+   "title": "Follow one book's journey",
+   "steps": [
+    "Choose a book such as Esther, Hebrews or Revelation.",
+    "Walk it through the 'How a book became Scripture' flowchart, answering the questions at each step.",
+    "Note who doubted it and why, and what led to its acceptance.",
+    "Write one sentence on what its journey teaches you."
+   ]
+  },
+  {
+   "title": "Spot the human hands",
+   "steps": [
+    "Read Jer 36, Rom 16:22, Ps 72:20, Prov 25:1 and Luke 1:1-4.",
+    "For each, write who is doing the work (prophet, scribe, editor, researcher).",
+    "Read 2 Tim 3:16 and 2 Pet 1:21.",
+    "Discuss: how do these passages change or deepen your picture of inspiration?"
+   ]
+  },
+  {
+   "title": "Read across the canon line",
+   "steps": [
+    "Read Sir 1 or Wisdom 7 in a Bible that includes them, and then Prov 8.",
+    "Note what is similar and what differs.",
+    "Discuss how a Catholic, an Anglican and a Reformed Christian would each use the passage.",
+    "Pray for Christians whose Bible differs from yours."
+   ]
+  },
+  {
+   "title": "A translator's choice",
+   "steps": [
+    "Read Jonah 4:6-11 in two or three translations, including one in Tamil or another language you know.",
+    "Note how each renders the plant.",
+    "Discuss the Oea story: when is it right to change a familiar wording, and how should churches handle the change?"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "author": "Augustine of Hippo",
+   "title": "Letter 71 (to Jerome)",
+   "year": 403,
+   "locator": "section 5 (the gourd at Oea)",
+   "publicDomain": true
+  },
+  {
+   "author": "Jerome",
+   "title": "Letter 112 (to Augustine; Letter 75 in Augustine's collection)",
+   "year": 404,
+   "locator": "section 22 (the gourd)",
+   "publicDomain": true
+  },
+  {
+   "author": "Augustine of Hippo",
+   "title": "City of God",
+   "year": 426,
+   "locator": "18.43",
+   "publicDomain": true
+  },
+  {
+   "author": "Augustine of Hippo",
+   "title": "On Christian Teaching",
+   "year": 397,
+   "locator": "2.8",
+   "publicDomain": true
+  },
+  {
+   "author": "Augustine of Hippo",
+   "title": "Against the Letter of Mani called Fundamental",
+   "year": 397,
+   "locator": "5",
+   "publicDomain": true
+  },
+  {
+   "author": "Jerome",
+   "title": "Preface to the books of Solomon; Preface to Tobit",
+   "year": 398,
+   "publicDomain": true,
+   "confidence": "needs-verification"
+  },
+  {
+   "author": "Flavius Josephus",
+   "title": "Against Apion",
+   "year": 95,
+   "locator": "1.37-43",
+   "publicDomain": true
+  },
+  {
+   "author": "Flavius Josephus",
+   "title": "Life",
+   "year": 99,
+   "locator": "9",
+   "publicDomain": true
+  },
+  {
+   "author": "Mishnah",
+   "title": "Yadayim",
+   "year": 200,
+   "locator": "3.5",
+   "publicDomain": true
+  },
+  {
+   "author": "Babylonian Talmud",
+   "title": "Shabbat 13b-14a; Megillah 7a; Bava Batra 14b-15a",
+   "year": 500,
+   "publicDomain": true
+  },
+  {
+   "author": "Eusebius of Caesarea",
+   "title": "Church History",
+   "year": 325,
+   "locator": "3.3; 3.25; 4.26 (Melito)",
+   "publicDomain": true
+  },
+  {
+   "author": "Athanasius of Alexandria",
+   "title": "Festal Letter 39",
+   "year": 367,
+   "publicDomain": true
+  },
+  {
+   "author": "Irenaeus of Lyon",
+   "title": "Against Heresies",
+   "year": 180,
+   "locator": "3.11.8",
+   "publicDomain": true
+  },
+  {
+   "author": "Justin Martyr",
+   "title": "First Apology",
+   "year": 155,
+   "locator": "67",
+   "publicDomain": true
+  },
+  {
+   "author": "Tertullian",
+   "title": "Against Marcion; Prescription against Heretics",
+   "year": 207,
+   "locator": "Prescription 30",
+   "publicDomain": true
+  },
+  {
+   "author": "Philo of Alexandria",
+   "title": "Life of Moses",
+   "year": 40,
+   "locator": "2.37",
+   "publicDomain": true
+  },
+  {
+   "author": "John Calvin",
+   "title": "Institutes of the Christian Religion",
+   "year": 1559,
+   "locator": "1.7.2",
+   "publicDomain": true
+  },
+  {
+   "author": "Council of Trent",
+   "title": "Decree on the Sacred Scriptures (Session 4)",
+   "year": 1546,
+   "publicDomain": true
+  },
+  {
+   "author": "Church of England",
+   "title": "Thirty-Nine Articles",
+   "year": 1563,
+   "locator": "Article VI",
+   "publicDomain": true
+  },
+  {
+   "author": "Westminster Assembly",
+   "title": "Westminster Confession of Faith",
+   "year": 1646,
+   "locator": "1.2-3",
+   "publicDomain": true
+  },
+  {
+   "author": "Second Vatican Council",
+   "title": "Dei Verbum",
+   "year": 1965,
+   "locator": "11"
+  },
+  {
+   "author": "Jack P. Lewis",
+   "title": "What Do We Mean by Jabneh?",
+   "year": 1964,
+   "locator": "Journal of Bible and Religion 32"
+  },
+  {
+   "author": "Roger Beckwith",
+   "title": "The Old Testament Canon of the New Testament Church",
+   "year": 1985
+  },
+  {
+   "author": "Lee Martin McDonald",
+   "title": "The Formation of the Biblical Canon (2 vols.)",
+   "year": 2017
+  },
+  {
+   "author": "Bruce M. Metzger",
+   "title": "The Canon of the New Testament: Its Origin, Development, and Significance",
+   "year": 1987
+  },
+  {
+   "author": "F. F. Bruce",
+   "title": "The Canon of Scripture",
+   "year": 1988
+  },
+  {
+   "author": "Edmon L. Gallagher and John D. Meade",
+   "title": "The Biblical Canon Lists from Early Christianity",
+   "year": 2017
+  },
+  {
+   "author": "Geoffrey Mark Hahneman",
+   "title": "The Muratorian Fragment and the Development of the Canon",
+   "year": 1992
+  },
+  {
+   "author": "Albert C. Sundberg",
+   "title": "Canon Muratori: A Fourth-Century List",
+   "year": 1973,
+   "locator": "Harvard Theological Review 66"
+  },
+  {
+   "author": "Michael J. Kruger",
+   "title": "Canon Revisited",
+   "year": 2012
+  },
+  {
+   "author": "John Barton",
+   "title": "Holy Writings, Sacred Text: The Canon in Early Christianity",
+   "year": 1997
+  },
+  {
+   "author": "Adolf Erman",
+   "title": "Eine ägyptische Quelle der 'Sprüche Salomos'",
+   "year": 1924
+  },
+  {
+   "author": "Michael V. Fox",
+   "title": "Proverbs 10-31 (Anchor Yale Bible)",
+   "year": 2009
+  },
+  {
+   "author": "Peter Enns",
+   "title": "Inspiration and Incarnation",
+   "year": 2005
+  },
+  {
+   "author": "J. I. Packer",
+   "title": "'Fundamentalism' and the Word of God",
+   "year": 1958
+  },
+  {
+   "author": "B. B. Warfield",
+   "title": "The Inspiration and Authority of the Bible",
+   "year": 1948,
+   "publicDomain": true
+  },
+  {
+   "author": "Emanuel Tov",
+   "title": "Textual Criticism of the Hebrew Bible",
+   "year": 2012
+  },
+  {
+   "author": "Daniel Jeyaraj",
+   "title": "Bartholomäus Ziegenbalg: The Father of Modern Protestant Mission",
+   "year": 2006,
+   "confidence": "needs-verification"
+  },
+  {
+   "author": "Brevard S. Childs",
+   "title": "Introduction to the Old Testament as Scripture",
+   "year": 1979
+  }
+ ]
+}
